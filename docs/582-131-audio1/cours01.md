@@ -183,7 +183,7 @@ Le son n’est pas seulement quelque chose qu’on entend :
 </div>
 
 <div class="grid grid-1-2" markdown>
-  ![](https://www.laabeja.pe/wp-content/uploads/2024/12/Untitled-9.png)
+  ![](https://cdn.due.com/blog/wp-content/uploads/2024/06/exploring_cinematic_storytelling.png)
 
   <small>Le son raconte une histoire</small><br>
   **[Le son raconte une histoire](./exercices/histoire.md){.stretched-link .back}**
