@@ -57,8 +57,7 @@ Cette méthode permet de réfléchir à sa structure et à son évolution.
 <div class="grid grid-1-2" markdown>
   ![](https://www.ateliersmedicis.fr/sites/atelier-medicis.fr/files/styles/max_650x650/public/2019-07/compilation%20dessins%20enfants%20.jpg?itok=rGzv1cVU)
 
-  <small>Exercice de dessin</small><br>
-  **[Cette activité prépare à comprendre l'enveloppe sonore.](https://www.youtube.com/watch?v=5Vb8NL3lNTs){.stretched-link .back}**
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/5Vb8NL3lNTs?si=IjEbBI-NKsomeJQE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 </div>
 
