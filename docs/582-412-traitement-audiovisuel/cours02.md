@@ -1,473 +1,763 @@
 # Cours 2
 
-Cours complet - Introduction à TouchDesigner et à la programmation nodale
+# Introduction à TouchDesigner et à la programmation nodale
 
-Basé sur le contenu de Traitement_video_cours2.pptx.
+## Objectifs du cours
 
-1. Introduction à TouchDesigner
+À la fin de ce cours, vous serez capable de :
 
-TouchDesigner est un environnement de programmation visuelle utilisé pour créer :
+- Comprendre les principes de base de TouchDesigner.
+- Différencier les flux visuels et les flux de données.
+- Comprendre la programmation nodale.
+- Utiliser les principales familles d'opérateurs.
+- Créer des réseaux interactifs simples.
+- Comprendre les enjeux de performance en temps réel.
+- Utiliser des données externes pour contrôler des visuels.
 
-des installations interactives ;
-des œuvres audiovisuelles ;
-des projections vidéo ;
-des interfaces interactives ;
-des expériences immersives ;
-des applications multimédias temps réel.
+---
 
-Contrairement à la programmation traditionnelle, TouchDesigner repose sur la programmation nodale, où l'on construit des réseaux d'opérateurs reliés entre eux.
+# 1. Qu'est-ce que TouchDesigner ?
 
-2. Les deux types de flux
+**TouchDesigner** est un logiciel de programmation visuelle permettant de créer des projets multimédias interactifs en temps réel.
 
-L'idée fondamentale de TouchDesigner est la circulation de deux types de flux dans un réseau :
+Applications courantes :
 
-Flux visuel
+- Installations interactives
+- Art numérique
+- Mapping vidéo
+- Interfaces interactives
+- Performances audiovisuelles
+- Réalité virtuelle et immersive
 
-Le flux visuel transporte des images :
+Contrairement à la programmation traditionnelle basée sur l'écriture de code, TouchDesigner repose principalement sur une approche appelée **programmation nodale**.
 
-images fixes ;
-vidéos ;
-textures ;
-rendus 3D.
-Le pixel
+---
 
-Toute image est composée de pixels.
+# 2. Les deux types de flux
 
-Chaque pixel contient 4 valeurs :
+## Flux visuel
 
-Canal	FonctionRouge (R)	Intensité du rouge
-Vert (G)	Intensité du vert
-Bleu (B)	Intensité du bleu
-Alpha (A)	Transparence
+Le flux visuel représente les informations graphiques :
 
-Ces valeurs sont stockées sous forme numérique.
+- Images
+- Vidéos
+- Textures
+- Rendus 3D
 
-Flux de données
+### Le pixel
 
-Un flux de données est constitué d'une ou plusieurs séries de nombres appelées canaux.
+Une image numérique est composée de pixels.
 
-Ces valeurs peuvent représenter :
+Chaque pixel contient généralement quatre canaux :
 
-la position de la souris ;
-les valeurs d'un capteur ;
-un signal audio ;
-des informations MIDI ;
-la date et l'heure ;
-des données provenant d'Internet.
-3. La programmation nodale
-Réseau
+| Canal | Description |
+|---------|---------|
+| R | Rouge |
+| G | Vert |
+| B | Bleu |
+| A | Alpha (transparence) |
 
-Un projet TouchDesigner est construit sous forme d'un réseau.
+L'ensemble de ces valeurs constitue les informations visuelles d'une image.
+
+---
+
+## Flux de données
+
+Le flux de données représente des valeurs numériques.
+
+Exemples :
+
+- Position de la souris
+- Données audio
+- Contrôleurs MIDI
+- Capteurs
+- Horloge système
+- Données provenant d'Internet
+
+Ces données peuvent ensuite être utilisées pour contrôler des éléments visuels.
+
+Exemple :
+
+```text
+Position souris → Déplacement d'une image
+Volume audio → Taille d'un cercle
+```
+
+---
+
+# 3. La programmation nodale
+
+## Le principe
+
+Dans TouchDesigner, un programme est construit sous forme de réseau.
 
 Un réseau est composé de :
 
-nœuds ;
-connexions ;
-flux d'information.
-Nœud
+- Nœuds
+- Connexions
+- Flux d'information
 
-Un nœud est une boîte qui effectue une opération.
+Chaque nœud effectue une opération précise.
 
-Dans TouchDesigner :
-
-Un nœud = un opérateur.
-
-Entrées et sorties
-
-Chaque opérateur possède :
-
-une ou plusieurs entrées ;
-une ou plusieurs sorties.
-
-Le principe est similaire à un système audio :
-
+```text
 Source → Traitement → Résultat
+```
 
+Exemple :
 
-ou
+```text
+Vidéo → Transformation → Affichage
+```
 
-Oscillateur → Filtre → Haut-parleur
+---
 
+## Les connexions
 
-Dans TouchDesigner :
+Les connexions permettent de faire circuler l'information entre les opérateurs.
 
-Movie File In → Displace → Out
+```text
+Operator A
+     │
+     ▼
+Operator B
+     │
+     ▼
+Operator C
+```
 
-4. Les familles d'opérateurs
+Chaque opérateur reçoit des données, les transforme puis transmet le résultat.
 
-Les familles regroupent des opérateurs compatibles entre eux.
+---
 
-5. TOP (Texture Operator)
-Définition
+# 4. Les familles d'opérateurs
 
-Les TOP manipulent les images.
+TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 
-Ils utilisent principalement le GPU.
+| Famille | Utilisation |
+|-----------|-------------|
+| TOP | Images et vidéos |
+| CHOP | Données et signaux |
+| SOP | Géométrie 3D |
+| MAT | Matériaux |
+| DAT | Texte et données |
+| COMP | Organisation des réseaux |
 
-Principales fonctions
-Importer des images
-JPG
-PNG
-TIFF
-Importer des vidéos
-MP4
-MOV
-AVI
-Générer des visuels
-texte ;
-formes ;
-motifs procéduraux.
-Fusionner des images
+---
 
-Comme dans Photoshop :
+# 5. Les TOP (Texture Operators)
 
-Composite TOP
-Over
-Add
-Multiply.
-Exemples de TOP
-Text TOP
+## Définition
 
-Création de texte dynamique.
+Les TOP servent à manipuler des images.
 
-Transform TOP
+Ils fonctionnent principalement avec le GPU, ce qui permet un traitement rapide des images.
+
+---
+
+## Principales utilisations
+
+### Importer des médias
+
+- Images JPG
+- Images PNG
+- Vidéos MP4
+- Vidéos MOV
+
+### Générer du contenu
+
+- Texte
+- Formes
+- Motifs procéduraux
+
+### Transformer une image
+
+- Rotation
+- Déplacement
+- Zoom
+- Distorsion
+
+### Combiner plusieurs images
+
+- Fusion
+- Addition
+- Multiplication
+- Superposition
+
+---
+
+## TOP courants
+
+### Movie File In TOP
+
+Importe un fichier vidéo.
+
+```text
+movie.mp4
+    ↓
+Movie File In TOP
+```
+
+### Text TOP
+
+Génère du texte comme image.
+
+### Transform TOP
 
 Permet :
 
-translation ;
-rotation ;
-mise à l'échelle.
-Composite TOP
+- rotation
+- translation
+- mise à l'échelle
 
-Fusion de plusieurs images.
+### Composite TOP
 
-6. CHOP (Channel Operator)
-Définition
+Combine plusieurs images.
 
-Les CHOP traitent des séquences de valeurs numériques.
+---
 
-CHOP signifie :
+# 6. Les CHOP (Channel Operators)
 
-CHannel OPerator.
+## Définition
 
-Canal
+Les CHOP manipulent des données numériques organisées en canaux.
 
-Un canal est une série d'échantillons numériques.
+Un canal est une série de valeurs.
 
-Exemples :
+Exemple :
 
-Canal	Informationtx	Position X
-ty	Position Y
-scale	Échelle
-volume	Niveau sonore
-Exemples de CHOP
-Mouse In CHOP
+| Canal | Valeur |
+|---------|---------|
+| tx | 0.5 |
+| ty | 0.2 |
+| scale | 1.2 |
+
+---
+
+## Utilisations fréquentes
+
+- Animation
+- Contrôle de paramètres
+- Audio
+- Capteurs
+- MIDI
+- Interaction utilisateur
+
+---
+
+## Mouse In CHOP
 
 Capture :
 
-position X ;
-position Y ;
-clics de souris.
-LFO CHOP
+- Position X
+- Position Y
+- Clics souris
+
+Exemple :
+
+```text
+Mouse In CHOP
+      ↓
+Position d'un objet
+```
+
+---
+
+## LFO CHOP
 
 Produit une oscillation périodique.
 
-Peut servir à :
+Applications :
 
-animer ;
-faire clignoter ;
-créer des mouvements répétitifs.
-Noise CHOP
+- Mouvement répétitif
+- Pulsation
+- Clignotement
 
-Génère un signal aléatoire fluide.
+```text
+LFO
+ ↓
+Rotation
+```
 
-Utilisations :
+---
 
-mouvement organique ;
-animation procédurale ;
-déformations.
-Math CHOP
+## Noise CHOP
 
-Permet :
+Produit un signal aléatoire fluide.
 
-changer une plage de valeurs ;
-additionner ;
-multiplier ;
-normaliser.
+Applications :
+
+- Mouvement organique
+- Tremblement
+- Effets naturels
+
+---
+
+## Math CHOP
+
+Permet de modifier les valeurs :
+
+- Addition
+- Multiplication
+- Conversion d'échelle
+- Normalisation
 
 Exemple :
 
+```text
 0 → 1
-↓
+```
+
+vers
+
+```text
 0 → 360
+```
 
+pour contrôler un angle de rotation.
 
-pour contrôler une rotation.
+---
 
-7. Relier des CHOP et des TOP
+# 7. Contrôle entre opérateurs
 
-Les connexions directes possibles :
+Il n'est généralement pas possible de connecter directement certains types d'opérateurs.
 
-TOP → TOP
-CHOP → CHOP
-
-Contrôle de paramètres
-
-Bien qu'on ne relie pas directement :
-
-CHOP → TOP
-
-
-on peut utiliser les valeurs d'un CHOP pour contrôler les paramètres d'un TOP.
+Cependant, les données d'un CHOP peuvent contrôler les paramètres d'autres opérateurs.
 
 Exemple :
 
+```text
 Mouse In CHOP
       ↓
-Position d'un texte
+Transform TOP
+```
 
-8. SOP (Surface Operator)
-Définition
+La position de la souris déplace l'image.
 
-Les SOP manipulent la géométrie 3D.
+---
 
-Les SOP utilisent principalement le CPU.
+# 8. Les SOP (Surface Operators)
 
-Types d'objets
-cubes ;
-sphères ;
-lignes ;
-particules ;
-courbes ;
-surfaces NURBS.
-Exemples
-Sphere SOP
+## Définition
 
-Création d'une sphère.
+Les SOP servent à créer et modifier la géométrie 3D.
 
-Box SOP
+Ils manipulent :
 
-Création d'un cube.
+- Points
+- Sommets
+- Arêtes
+- Polygones
 
-Attribute Create SOP
+---
 
-Ajout de nouvelles propriétés aux sommets et surfaces.
+## Géométries courantes
 
-9. MAT (Material Operator)
-Définition
+### Box SOP
 
-Les MAT permettent de définir l'apparence des objets 3D.
+Crée un cube.
 
-Ils sont calculés par le GPU.
+### Sphere SOP
 
-Fonctions
+Crée une sphère.
 
-Un matériau peut définir :
+### Grid SOP
 
-la couleur ;
-la réflexion ;
-la brillance ;
-les textures ;
-les reliefs.
-Constant MAT
+Crée une grille.
 
-Matériau simple avec couleur uniforme.
+### Line SOP
 
-Phong MAT
+Crée une ligne.
 
-Le matériau le plus fréquemment utilisé.
+---
 
-Permet :
+## Applications
 
-éclairage ;
-spéculaire ;
-textures ;
-normal maps.
-Normal Map
+- Modélisation
+- Animation 3D
+- Particules
+- Visualisation de données
 
-Une image utilisée pour simuler du relief sans ajouter de polygones.
+---
 
-Height Map
+# 9. Les MAT (Material Operators)
 
-Une texture utilisée pour déformer une surface.
+## Définition
 
-10. DAT (Data Operator)
-Définition
+Les MAT déterminent l'apparence visuelle d'un objet 3D.
 
-Les DAT servent à manipuler du texte et des données.
+Ils contrôlent :
 
-Types de données
-Texte
+- Couleur
+- Réflexion
+- Brillance
+- Transparence
+- Textures
 
-Chaînes de caractères :
+---
 
-Bonjour
-TouchDesigner
+## Constant MAT
 
-Tableaux
+Matériau simple.
 
-Données sous forme tabulaire :
+Caractéristiques :
 
-Nom	ValeurTempérature	23
-Humidité	55
-Applications
+- Couleur uniforme
+- Aucun éclairage complexe
 
-Les DAT permettent :
+---
 
-d'écrire du Python ;
-de lire du XML ;
-de recevoir des informations réseau ;
-de communiquer avec Arduino ;
-d'accéder à des API Web.
-11. Python dans TouchDesigner
+## Phong MAT
 
-TouchDesigner intègre Python.
+Matériau plus réaliste.
 
-On peut :
+Fonctions :
 
-créer des canaux ;
-modifier des paramètres ;
-automatiser un réseau ;
-traiter des données externes.
+- Éclairage
+- Reflets
+- Textures
+- Effets spéculaires
+
+---
+
+## Normal Map
+
+Permet de simuler du relief sans ajouter de géométrie.
+
+Avantages :
+
+- Plus réaliste
+- Très performant
+
+---
+
+## Height Map
+
+Utilise une image pour déformer une surface.
+
+Applications :
+
+- Terrains
+- Eau
+- Reliefs
+
+---
+
+# 10. Les DAT (Data Operators)
+
+## Définition
+
+Les DAT servent à travailler avec du texte et des données structurées.
+
+---
+
+## Types de DAT
+
+### Text DAT
+
+Contient du texte.
 
 Exemple :
 
+```text
+Bonjour TouchDesigner
+```
+
+### Table DAT
+
+Contient des tableaux.
+
+| Nom | Valeur |
+|------|----------|
+| Température | 21 |
+| Humidité | 55 |
+
+---
+
+## Utilisations
+
+- Scripts Python
+- Communications réseau
+- Fichiers XML
+- Fichiers CSV
+- APIs Web
+- Arduino
+
+---
+
+# 11. Python dans TouchDesigner
+
+TouchDesigner intègre Python pour automatiser le comportement des projets.
+
+Exemple :
+
+```python
 op('constant1').par.value0 = 10
+```
 
-12. Données provenant d'Internet
+Cette ligne modifie la valeur d'un opérateur.
 
-TouchDesigner peut interroger des API.
+---
 
-Exemple montré dans le cours :
+## Applications
 
-récupération de données météo ;
-format XML ;
-traitement avec des DAT.
+- Contrôle des paramètres
+- Automatisation
+- Création dynamique de contenu
+- Traitement de données externes
 
-Flux typique :
+---
 
-API Web
-   ↓
+# 12. Utiliser des données provenant d'Internet
+
+TouchDesigner peut récupérer des données à partir d'APIs Web.
+
+Exemple :
+
+```text
+API météo
+    ↓
 Web DAT
-   ↓
+    ↓
 XML DAT
-   ↓
+    ↓
 Table DAT
-   ↓
-Visualisation
+    ↓
+Visualisation graphique
+```
 
-13. COMP (Component)
-Définition
+Applications :
 
-Les COMP permettent de regrouper plusieurs opérateurs dans un seul bloc logique.
+- Données météorologiques
+- Données financières
+- Réseaux sociaux
+- Objets connectés
 
-Pourquoi utiliser les COMP
-mieux organiser un projet ;
-créer des modules réutilisables ;
-construire une hiérarchie ;
-encapsuler la complexité.
-Types de COMP
-Objets 3D
-Interface utilisateur
-Composants généraux
-Composants dynamiques (physique)
-14. Générateurs et filtres
-Générateurs
+---
 
-Créent des données.
+# 13. Les COMP (Components)
+
+## Définition
+
+Les COMP servent à organiser les projets.
+
+Ils regroupent plusieurs opérateurs dans un seul composant.
+
+---
+
+## Pourquoi utiliser les COMP ?
+
+### Organisation
+
+Un grand projet devient plus facile à gérer.
+
+### Réutilisation
+
+Un composant peut être réutilisé dans plusieurs projets.
+
+### Encapsulation
+
+On peut cacher la complexité interne.
+
+---
+
+## Exemple
+
+```text
+Projet
+│
+├── Interface COMP
+├── Audio COMP
+├── Vidéo COMP
+└── Contrôle COMP
+```
+
+---
+
+# 14. Générateurs et filtres
+
+## Générateurs
+
+Créent des données ou des images.
 
 Exemples :
 
-Noise
-LFO
-Text
-Constant
+- Noise CHOP
+- LFO CHOP
+- Constant CHOP
+- Text TOP
 
-Ils n'ont généralement pas d'entrée.
+Ils produisent de l'information sans nécessairement recevoir d'entrée.
 
-Filtres
+---
 
-Reçoivent un flux et le modifient.
+## Filtres
+
+Modifient une entrée existante.
 
 Exemples :
 
-Transform
-Math
-Composite
-Blur
-15. Interface de TouchDesigner
+- Transform TOP
+- Blur TOP
+- Composite TOP
+- Math CHOP
 
-L'interface comprend trois grandes zones.
+```text
+Entrée
+  ↓
+Filtre
+  ↓
+Résultat
+```
 
-Zone supérieure
-menus ;
-outils ;
-statistiques ;
-mode performance.
-Éditeur de réseaux
+---
 
-Zone principale où l'on construit les réseaux d'opérateurs.
+# 15. Interface de TouchDesigner
 
-Timeline
+## Éditeur de réseaux
 
-Contrôle :
+Zone principale de travail.
 
-lecture ;
-arrêt ;
-temps ;
-animation.
-16. Temps réel et performance
-FPS
+Permet :
+
+- Créer des opérateurs
+- Connecter les opérateurs
+- Organiser les réseaux
+
+---
+
+## Fenêtre des paramètres
+
+Affiche les propriétés de l'opérateur sélectionné.
+
+Exemples :
+
+- Taille
+- Position
+- Couleur
+- Rotation
+
+---
+
+## Timeline
+
+Permet :
+
+- Lecture
+- Arrêt
+- Contrôle du temps
+- Animation
+
+---
+
+## Palette
+
+Bibliothèque d'opérateurs et de composants.
+
+---
+
+# 16. Temps réel et performance
+
+## FPS
 
 FPS signifie :
 
-Frames Per Second
+**Frames Per Second**
 
-Nombre d'images affichées par seconde.
+Nombre d'images affichées chaque seconde.
 
-Valeur standard :
+Objectif habituel :
 
+```text
 60 FPS
+```
 
-Temps par image
+---
+
+## Temps disponible par image
 
 À 60 FPS :
 
+```text
 1000 ms ÷ 60
 =
 16,6 ms
+```
 
-Frame Drop
+Chaque image doit être calculée en moins de 16,6 ms.
 
-Si le calcul d'une image dure plus de 16,6 ms :
+---
 
-certaines images sont perdues ;
-l'animation devient saccadée.
-Cooking
+## Frame Drop
 
-Le « Cooking » représente l'exécution des calculs du réseau.
+Lorsque le calcul prend trop de temps :
 
-17. Projet type TouchDesigner
+- certaines images sont perdues ;
+- l'animation devient moins fluide.
 
-Exemple complet :
+---
 
+## Cooking
+
+Le « cooking » représente le calcul effectué par les opérateurs.
+
+Plus un réseau est complexe, plus le temps de cuisson augmente.
+
+---
+
+# 17. Exemple de projet complet
+
+Créer une vidéo déformée par un bruit procédural.
+
+```text
 Movie File In TOP
-        ↓
+        │
+        ▼
 Displace TOP
-        ↓
+        │
+        ▼
 Out TOP
+```
 
+Le déplacement est généré par :
 
-Le Displace utilise :
-
+```text
 Noise CHOP
-        ↓
+       │
+       ▼
 CHOP To TOP
-        ↓
-Texture de déplacement
+       │
+       ▼
+Displace TOP
+```
 
+Résultat :
 
-Ce réseau produit une vidéo déformée de façon dynamique grâce à un signal aléatoire.
+- La vidéo se déforme continuellement.
+- Le mouvement est fluide et organique.
+- Aucun calcul manuel n'est nécessaire.
+
+---
+
+# Résumé
+
+Les notions fondamentales à maîtriser sont :
+
+1. Flux visuels et flux de données
+2. Pixels et canaux RGBA
+3. Programmation nodale
+4. Réseaux et opérateurs
+5. TOP (images et vidéos)
+6. CHOP (données et animation)
+7. SOP (géométrie 3D)
+8. MAT (matériaux)
+9. DAT (texte et données)
+10. COMP (organisation)
+11. Python
+12. APIs Web
+13. Temps réel et FPS
+14. Optimisation des réseaux
+
+Une bonne compréhension de ces concepts constitue la base du développement multimédia interactif avec TouchDesigner.
 
 
 
