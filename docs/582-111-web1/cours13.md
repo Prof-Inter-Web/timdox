@@ -1,6 +1,6 @@
 # Cours 13
 
-![Projet - T.I.M](/assets/images/projet-tim2.png)
+![Projet - T.I.M](./assets/images/projet-tim2.png)
 
 [stop]
 * Cours 13 : Début du TP2 (Aujourd'hui)
