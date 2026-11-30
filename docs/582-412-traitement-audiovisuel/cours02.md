@@ -4,18 +4,6 @@
 
 ## Objectifs du cours
 
-À la fin de ce cours, vous serez capable de :
-
-- Comprendre les principes de base de TouchDesigner.
-- Différencier les flux visuels et les flux de données.
-- Comprendre la programmation nodale.
-- Utiliser les principales familles d'opérateurs.
-- Créer des réseaux interactifs simples.
-- Comprendre les enjeux de performance en temps réel.
-- Utiliser des données externes pour contrôler des visuels.
-
----
-
 # 1. Qu'est-ce que TouchDesigner ?
 
 **TouchDesigner** est un logiciel de programmation visuelle permettant de créer des projets multimédias interactifs en temps réel.
@@ -31,7 +19,6 @@ Applications courantes :
 
 Contrairement à la programmation traditionnelle basée sur l'écriture de code, TouchDesigner repose principalement sur une approche appelée **programmation nodale**.
 
----
 
 # 2. Les deux types de flux
 
@@ -83,7 +70,6 @@ Position souris → Déplacement d'une image
 Volume audio → Taille d'un cercle
 ```
 
----
 
 # 3. La programmation nodale
 
@@ -127,7 +113,6 @@ Operator C
 
 Chaque opérateur reçoit des données, les transforme puis transmet le résultat.
 
----
 
 # 4. Les familles d'opérateurs
 
@@ -142,7 +127,6 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 | DAT | Texte et données |
 | COMP | Organisation des réseaux |
 
----
 
 # 5. Les TOP (Texture Operators)
 
@@ -213,7 +197,6 @@ Permet :
 
 Combine plusieurs images.
 
----
 
 # 6. Les CHOP (Channel Operators)
 
@@ -315,7 +298,6 @@ vers
 
 pour contrôler un angle de rotation.
 
----
 
 # 7. Contrôle entre opérateurs
 
@@ -333,7 +315,6 @@ Transform TOP
 
 La position de la souris déplace l'image.
 
----
 
 # 8. Les SOP (Surface Operators)
 
@@ -377,7 +358,6 @@ Crée une ligne.
 - Particules
 - Visualisation de données
 
----
 
 # 9. Les MAT (Material Operators)
 
@@ -440,7 +420,6 @@ Applications :
 - Eau
 - Reliefs
 
----
 
 # 10. Les DAT (Data Operators)
 
@@ -482,7 +461,6 @@ Contient des tableaux.
 - APIs Web
 - Arduino
 
----
 
 # 11. Python dans TouchDesigner
 
@@ -505,7 +483,6 @@ Cette ligne modifie la valeur d'un opérateur.
 - Création dynamique de contenu
 - Traitement de données externes
 
----
 
 # 12. Utiliser des données provenant d'Internet
 
@@ -532,7 +509,6 @@ Applications :
 - Réseaux sociaux
 - Objets connectés
 
----
 
 # 13. Les COMP (Components)
 
@@ -571,8 +547,6 @@ Projet
 └── Contrôle COMP
 ```
 
----
-
 # 14. Générateurs et filtres
 
 ## Générateurs
@@ -609,7 +583,6 @@ Filtre
 Résultat
 ```
 
----
 
 # 15. Interface de TouchDesigner
 
@@ -653,7 +626,6 @@ Permet :
 
 Bibliothèque d'opérateurs et de composants.
 
----
 
 # 16. Temps réel et performance
 
@@ -702,7 +674,6 @@ Le « cooking » représente le calcul effectué par les opérateurs.
 
 Plus un réseau est complexe, plus le temps de cuisson augmente.
 
----
 
 # 17. Exemple de projet complet
 
@@ -737,27 +708,6 @@ Résultat :
 - Aucun calcul manuel n'est nécessaire.
 
 ---
-
-# Résumé
-
-Les notions fondamentales à maîtriser sont :
-
-1. Flux visuels et flux de données
-2. Pixels et canaux RGBA
-3. Programmation nodale
-4. Réseaux et opérateurs
-5. TOP (images et vidéos)
-6. CHOP (données et animation)
-7. SOP (géométrie 3D)
-8. MAT (matériaux)
-9. DAT (texte et données)
-10. COMP (organisation)
-11. Python
-12. APIs Web
-13. Temps réel et FPS
-14. Optimisation des réseaux
-
-Une bonne compréhension de ces concepts constitue la base du développement multimédia interactif avec TouchDesigner.
 
 
 
