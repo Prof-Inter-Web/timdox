@@ -183,7 +183,7 @@ Le son n’est pas seulement quelque chose qu’on entend :
 </div>
 
 <div class="grid grid-1-2" markdown>
-  ![](https://immersiveexperience.fr/wp-content/uploads/2019/04/Reapprendre-Immersive-Experience.png)
+  ![](https://www.laabeja.pe/wp-content/uploads/2024/12/Untitled-9.png)
 
   <small>Le son raconte une histoire</small><br>
   **[Le son raconte une histoire](./exercices/histoire.md){.stretched-link .back}**
