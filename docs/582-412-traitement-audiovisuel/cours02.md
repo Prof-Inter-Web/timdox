@@ -1,8 +1,5 @@
 # Cours 2
 
-# Introduction à TouchDesigner et à la programmation nodale
-
-
 # 1. Qu'est-ce que TouchDesigner ?
 
 **TouchDesigner** est un logiciel de programmation visuelle permettant de créer des projets multimédias interactifs en temps réel.
@@ -69,7 +66,7 @@ Exemple :
 Position souris → Déplacement d'une image
 Volume audio → Taille d'un cercle
 ```
-
+<br>
 
 # 3. La programmation nodale
 
@@ -112,7 +109,7 @@ Operator C
 ```
 
 Chaque opérateur reçoit des données, les transforme puis transmet le résultat.
-
+<br>
 
 # 4. Les familles d'opérateurs
 
@@ -126,7 +123,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 | MAT | Matériaux |
 | DAT | Texte et données |
 | COMP | Organisation des réseaux |
-
+<br>
 
 # 5. Les TOP (Texture Operators)
 
@@ -196,7 +193,7 @@ Permet :
 ### Composite TOP
 
 Combine plusieurs images.
-
+<br>
 
 # 6. Les CHOP (Channel Operators)
 
@@ -298,7 +295,7 @@ vers
 
 pour contrôler un angle de rotation.
 
-
+<br>
 # 7. Contrôle entre opérateurs
 
 Il n'est généralement pas possible de connecter directement certains types d'opérateurs.
@@ -315,7 +312,7 @@ Transform TOP
 
 La position de la souris déplace l'image.
 
-
+<br>
 # 8. Les SOP (Surface Operators)
 
 ## Définition
@@ -358,7 +355,7 @@ Crée une ligne.
 - Particules
 - Visualisation de données
 
-
+<br>
 # 9. Les MAT (Material Operators)
 
 ## Définition
@@ -420,7 +417,7 @@ Applications :
 - Eau
 - Reliefs
 
-
+<br>
 # 10. Les DAT (Data Operators)
 
 ## Définition
@@ -460,7 +457,7 @@ Contient des tableaux.
 - Fichiers CSV
 - APIs Web
 - Arduino
-
+<br>
 
 # 11. Python dans TouchDesigner
 
@@ -483,7 +480,7 @@ Cette ligne modifie la valeur d'un opérateur.
 - Création dynamique de contenu
 - Traitement de données externes
 
-
+<br>
 # 12. Utiliser des données provenant d'Internet
 
 TouchDesigner peut récupérer des données à partir d'APIs Web.
@@ -509,7 +506,7 @@ Applications :
 - Réseaux sociaux
 - Objets connectés
 
-
+<br>
 # 13. Les COMP (Components)
 
 ## Définition
@@ -546,7 +543,7 @@ Projet
 ├── Vidéo COMP
 └── Contrôle COMP
 ```
-
+<br>
 # 14. Générateurs et filtres
 
 ## Générateurs
@@ -582,7 +579,7 @@ Filtre
   ↓
 Résultat
 ```
-
+<br>
 
 # 15. Interface de TouchDesigner
 
@@ -625,7 +622,7 @@ Permet :
 ## Palette
 
 Bibliothèque d'opérateurs et de composants.
-
+<br>
 
 # 16. Temps réel et performance
 
@@ -673,7 +670,7 @@ Lorsque le calcul prend trop de temps :
 Le « cooking » représente le calcul effectué par les opérateurs.
 
 Plus un réseau est complexe, plus le temps de cuisson augmente.
-
+<br>
 
 # 17. Exemple de projet complet
 
