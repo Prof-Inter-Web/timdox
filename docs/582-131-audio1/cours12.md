@@ -11,6 +11,22 @@
 **Fichier audionumérique (.wav) de 2 minutes avec dossier de travail**  
 **Date de remise : Cours 15 (avant le cours)**
 
+## Exemples
+# 1
+![type:audio](./assets/audio/gravel_kellie.mp3)
+
+# 2
+![type:audio](./assets/audio/brisebois_alicia.mp3)
+
+#3
+![type:audio](./assets/audio/gutierrez_gael.mp3)
+
+#4
+![type:audio](./assets/audio/bozelko_thomas.mp3)
+
+#5
+![type:audio](./assets/audio/nadeau_marc_olivier.mp3)
+
 
 ## OBJECTIFS D’APPRENTISSAGE
 
