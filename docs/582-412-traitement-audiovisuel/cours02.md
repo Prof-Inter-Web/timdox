@@ -2,7 +2,6 @@
 
 # Introduction à TouchDesigner et à la programmation nodale
 
-## Objectifs du cours
 
 # 1. Qu'est-ce que TouchDesigner ?
 
@@ -19,6 +18,7 @@ Applications courantes :
 
 Contrairement à la programmation traditionnelle basée sur l'écriture de code, TouchDesigner repose principalement sur une approche appelée **programmation nodale**.
 
+<br>
 
 # 2. Les deux types de flux
 
