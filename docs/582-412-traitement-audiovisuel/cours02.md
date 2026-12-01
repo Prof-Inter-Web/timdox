@@ -129,6 +129,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 | MAT | Matériaux |
 | DAT | Texte et données |
 | COMP | Organisation des réseaux |
+
 <br>
 
 # 5. Les TOP (Texture Operators)
@@ -170,23 +171,16 @@ Ils fonctionnent principalement avec le GPU, ce qui permet un traitement rapide 
 - Multiplication
 - Superposition
 
----
 
 ## TOP courants
 
-### Movie File In TOP
+- ### Movie File In TOP
 
-Importe un fichier vidéo.
+ - Importe un fichier vidéo.
 
-```text
-movie.mp4
-    ↓
-Movie File In TOP
-```
+- ### Text TOP
 
-### Text TOP
-
-Génère du texte comme image.
+ - Génère du texte comme image.
 
 ### Transform TOP
 
