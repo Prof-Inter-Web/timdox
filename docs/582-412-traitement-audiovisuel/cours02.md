@@ -137,9 +137,9 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 
 	<br>
 	
-	# Les TOP (Texture Operators)
+	**Les TOP (Texture Operators)**
 
-	## Définition
+	Définition :
 
 	Les TOP servent à manipuler des images.
 
@@ -147,29 +147,29 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 
 
 
-	## Principales utilisations
+	**Principales utilisations**
 
-	### Importer des médias
+	Importer des médias :
 
 	- Images JPG
 	- Images PNG
 	- Vidéos MP4
 	- Vidéos MOV
 
-	### Générer du contenu
+	Générer du contenu :
 
 	- Texte
 	- Formes
 	- Motifs procéduraux
 
-	### Transformer une image
+	Transformer une image :
 
 	- Rotation
 	- Déplacement
 	- Zoom
 	- Distorsion
 
-	### Combiner plusieurs images
+	Combiner plusieurs images :
 
 	- Fusion
 	- Addition
@@ -177,17 +177,17 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	- Superposition
 
 
-	## TOP courants
+	**TOP courants**
 
-	### Movie File In TOP
+	Movie File In TOP :
 
 	- Importe un fichier vidéo.
 
-	### Text TOP
+	Text TOP :
 
 	- Génère du texte comme image.
 
-	### Transform TOP
+	Transform TOP :
 
 	Permet :
 
@@ -195,7 +195,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	- translation
 	- mise à l'échelle
 
-	### Composite TOP
+	**Composite TOP**
 
 	Combine plusieurs images.
 
@@ -203,9 +203,9 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 
 	<br>
 
-	# Les CHOP (Channel Operators)
+	**Les CHOP (Channel Operators)**
 	 
-	## Définition
+	Définition :
 	 
 	Les CHOP manipulent des données numériques organisées en canaux.
 	 
@@ -221,7 +221,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	 
 
 	 
-	## Utilisations fréquentes
+	Utilisations fréquentes :
 	 
 	- Animation
 	- Contrôle de paramètres
@@ -232,7 +232,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	 
 
 	 
-	## Mouse In CHOP
+	Mouse In CHOP :
 	 
 	Capture :
 	 
@@ -250,7 +250,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	 
 	
 	 
-	## LFO CHOP
+	**LFO CHOP**
 	 
 	Produit une oscillation périodique.
 	 
@@ -268,7 +268,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	 
 	
 	 
-	## Noise CHOP
+	**Noise CHOP**
 	 
 	Produit un signal aléatoire fluide.
 	 
@@ -280,7 +280,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	 
 
 	 
-	## Math CHOP
+	**Math CHOP**
 	 
 	Permet de modifier les valeurs :
 	 
@@ -305,7 +305,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	 
 	<br>
 	 
-	# Contrôle entre opérateurs
+	**Contrôle entre opérateurs**
 	 
 	Il n'est généralement pas possible de connecter directement certains types d'opérateurs.
 	Cependant, les données d'un CHOP peuvent contrôler les paramètres d'autres opérateurs.
@@ -324,9 +324,9 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 
 	<br>
 	
-	# Les SOP (Surface Operators)
+	**Les SOP (Surface Operators)**
 	
-	## Définition
+	Définition :
 	
 	Les SOP servent à créer et modifier la géométrie 3D.
 	
@@ -339,27 +339,27 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	
 	
 	
-	## Géométries courantes
+	**Géométries courantes:
 	
-	### Box SOP
+	Box SOP :
 	
-	Crée un cube.
+	- Crée un cube.
 	
-	### Sphere SOP
+	Sphere SOP :
 	
-	Crée une sphère.
+	- Crée une sphère.
 	
-	### Grid SOP
+	Grid SOP :
 	
-	Crée une grille.
+	- Crée une grille.
 	
-	### Line SOP
+	Line SOP :
 	
-	Crée une ligne.
+	- Crée une ligne.
 	
 
 	
-	## Applications
+	**Applications**
 	
 	- Modélisation
 	- Animation 3D
@@ -370,9 +370,9 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 
 	<br>
 	
-	# Les MAT (Material Operators)
+	**Les MAT (Material Operators)**
 	
-	## Définition
+	Définition :
 	
 	Les MAT déterminent l'apparence visuelle d'un objet 3D.
 	
@@ -386,7 +386,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	
 	
 	
-	## Constant MAT
+	**Constant MAT**
 	
 	Matériau simple.
 	
@@ -397,7 +397,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	
 	
 	
-	## Phong MAT
+	**Phong MAT**
 	
 	Matériau plus réaliste.
 	
@@ -410,7 +410,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	
 	
 	
-	## Normal Map
+	**Normal Map**
 	
 	Permet de simuler du relief sans ajouter de géométrie.
 	
@@ -421,7 +421,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	
 	
 	
-	## Height Map
+	**Height Map**
 	
 	Utilise une image pour déformer une surface.
 	
@@ -435,17 +435,17 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 
 	<br>
 	
-	# Les DAT (Data Operators)
+	**Les DAT (Data Operators)**
 	
-	## Définition
+	Définition :
 	
 	Les DAT servent à travailler avec du texte et des données structurées.
 	
 	
 	
-	## Types de DAT
+	**Types de DAT**
 	
-	### Text DAT
+	Text DAT :
 	
 	Contient du texte.
 	
@@ -455,7 +455,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	Bonjour TouchDesigner
 	```
 	
-	### Table DAT
+	Table DAT :
 	
 	Contient des tableaux.
 	
@@ -466,7 +466,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	
 	
 	
-	## Utilisations
+	**Utilisations**
 	
 	- Scripts Python
 	- Communications réseau
@@ -476,7 +476,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	- Arduino
 	<br>
 	
-	# Python dans TouchDesigner
+	**Python dans TouchDesigner**
 	
 	TouchDesigner intègre Python pour automatiser le comportement des projets.
 	
@@ -490,7 +490,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	
 	
 	
-	## Applications
+	**Applications**
 	
 	- Contrôle des paramètres
 	- Automatisation
@@ -499,7 +499,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	
 	<br>
 	
-	# Utiliser des données provenant d'Internet
+	**Utiliser des données provenant d'Internet**
 	
 	TouchDesigner peut récupérer des données à partir d'APIs Web.
 	
@@ -528,9 +528,9 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 
 	<br>
 	
-	# Les COMP (Components)
+	**Les COMP (Components)**
 	
-	## Définition
+	Définition :
 	
 	Les COMP servent à organiser les projets.
 	
@@ -538,23 +538,23 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	
 	
 	
-	## Pourquoi utiliser les COMP ?
+	**Pourquoi utiliser les COMP ?**
 	
-	### Organisation
+	Organisation :
 	
 	Un grand projet devient plus facile à gérer.
 	
-	### Réutilisation
+	Réutilisation :
 	
 	Un composant peut être réutilisé dans plusieurs projets.
 	
-	### Encapsulation
+	Encapsulation :
 	
 	On peut cacher la complexité interne.
 	
 	
 	
-	## Exemple
+	**Exemple**
 	
 	```text
 	Projet
