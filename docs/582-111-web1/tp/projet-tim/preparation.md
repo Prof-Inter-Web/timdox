@@ -22,7 +22,7 @@ Exemples :
 
 ![](./exemple.png){data-zoom-image}
 
-- [ ] Dans le document de conception, pour chacune des **5 énigmes**, remplir les informations suivantes :
+- [ ] Dans le document de conception, pour chacune des **6 énigmes**, remplir les informations suivantes :
 
   - **Numéro d'énigme** (#1, #2, #3 ...)
   - **Type d'énigme**
