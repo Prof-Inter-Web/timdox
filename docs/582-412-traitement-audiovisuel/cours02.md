@@ -651,7 +651,7 @@ Permet :
 
 ### Palette
 
-![](https://docs.derivative.ca/images/2/2b/Palette.2.jpg){.w-100 data-zoom-image}
+![](https://docs.derivative.ca/images/2/2b/Palette.2.jpg){.w-50 data-zoom-image}
 
 Bibliothèque d'opérateurs et de composants.
 
