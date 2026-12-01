@@ -132,185 +132,188 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 
 <br>
 
-# 5. Les TOP (Texture Operators)
+=== "TOP"
 
-## Définition
+     # Les TOP (Texture Operators)
+     
+     ## Définition
+     
+     Les TOP servent à manipuler des images.
+     
+     Ils fonctionnent principalement avec le GPU, ce qui permet un traitement rapide des images.
+     
+     
+     
+     ## Principales utilisations
+     
+     ### Importer des médias
+     
+     - Images JPG
+     - Images PNG
+     - Vidéos MP4
+     - Vidéos MOV
+     
+     ### Générer du contenu
+     
+     - Texte
+     - Formes
+     - Motifs procéduraux
+     
+     ### Transformer une image
+     
+     - Rotation
+     - Déplacement
+     - Zoom
+     - Distorsion
+     
+     ### Combiner plusieurs images
+     
+     - Fusion
+     - Addition
+     - Multiplication
+     - Superposition
+     
+     
+     ## TOP courants
+     
+     ### Movie File In TOP
+     
+       - Importe un fichier vidéo.
+     
+     ### Text TOP
+     
+      - Génère du texte comme image.
+     
+     ### Transform TOP
+     
+     Permet :
+     
+     - rotation
+     - translation
+     - mise à l'échelle
+     
+     ### Composite TOP
+     
+     Combine plusieurs images.
 
-Les TOP servent à manipuler des images.
+=== "CHOP"
 
-Ils fonctionnent principalement avec le GPU, ce qui permet un traitement rapide des images.
-
-
-
-## Principales utilisations
-
-### Importer des médias
-
-- Images JPG
-- Images PNG
-- Vidéos MP4
-- Vidéos MOV
-
-### Générer du contenu
-
-- Texte
-- Formes
-- Motifs procéduraux
-
-### Transformer une image
-
-- Rotation
-- Déplacement
-- Zoom
-- Distorsion
-
-### Combiner plusieurs images
-
-- Fusion
-- Addition
-- Multiplication
-- Superposition
-
-
-## TOP courants
-
-### Movie File In TOP
-
-  - Importe un fichier vidéo.
-
-### Text TOP
-
- - Génère du texte comme image.
-
-### Transform TOP
-
-Permet :
-
-- rotation
-- translation
-- mise à l'échelle
-
-### Composite TOP
-
-Combine plusieurs images.
-<br>
-
-# 6. Les CHOP (Channel Operators)
-
-## Définition
-
-Les CHOP manipulent des données numériques organisées en canaux.
-
-Un canal est une série de valeurs.
-
-Exemple :
-
-| Canal | Valeur |
-|---------|---------|
-| tx | 0.5 |
-| ty | 0.2 |
-| scale | 1.2 |
-
----
-
-## Utilisations fréquentes
-
-- Animation
-- Contrôle de paramètres
-- Audio
-- Capteurs
-- MIDI
-- Interaction utilisateur
-
----
-
-## Mouse In CHOP
-
-Capture :
-
-- Position X
-- Position Y
-- Clics souris
-
-Exemple :
-
-```text
-Mouse In CHOP
+     # Les CHOP (Channel Operators)
+     
+     ## Définition
+     
+     Les CHOP manipulent des données numériques organisées en canaux.
+     
+     Un canal est une série de valeurs.
+     
+     Exemple :
+     
+     | Canal | Valeur |
+     |---------|---------|
+     | tx | 0.5 |
+     | ty | 0.2 |
+     | scale | 1.2 |
+     
+     ---
+     
+     ## Utilisations fréquentes
+     
+     - Animation
+     - Contrôle de paramètres
+     - Audio
+     - Capteurs
+     - MIDI
+     - Interaction utilisateur
+     
+     ---
+     
+     ## Mouse In CHOP
+     
+     Capture :
+     
+     - Position X
+     - Position Y
+     - Clics souris
+     
+     Exemple :
+     
+     ```text
+     Mouse In CHOP
+           ↓
+     Position d'un objet
+     ```
+     
+     ---
+     
+     ## LFO CHOP
+     
+     Produit une oscillation périodique.
+     
+     Applications :
+     
+     - Mouvement répétitif
+     - Pulsation
+     - Clignotement
+     
+     ```text
+     LFO
       ↓
-Position d'un objet
-```
-
----
-
-## LFO CHOP
-
-Produit une oscillation périodique.
-
-Applications :
-
-- Mouvement répétitif
-- Pulsation
-- Clignotement
-
-```text
-LFO
- ↓
-Rotation
-```
-
----
-
-## Noise CHOP
-
-Produit un signal aléatoire fluide.
-
-Applications :
-
-- Mouvement organique
-- Tremblement
-- Effets naturels
-
----
-
-## Math CHOP
-
-Permet de modifier les valeurs :
-
-- Addition
-- Multiplication
-- Conversion d'échelle
-- Normalisation
-
-Exemple :
-
-```text
-0 → 1
-```
-
-vers
-
-```text
-0 → 360
-```
-
-pour contrôler un angle de rotation.
-
-<br>
-# 7. Contrôle entre opérateurs
-
-Il n'est généralement pas possible de connecter directement certains types d'opérateurs.
-
-Cependant, les données d'un CHOP peuvent contrôler les paramètres d'autres opérateurs.
-
-Exemple :
-
-```text
-Mouse In CHOP
-      ↓
-Transform TOP
-```
-
-La position de la souris déplace l'image.
+     Rotation
+     ```
+     
+     ---
+     
+     ## Noise CHOP
+     
+     Produit un signal aléatoire fluide.
+     
+     Applications :
+     
+     - Mouvement organique
+     - Tremblement
+     - Effets naturels
+     
+     ---
+     
+     ## Math CHOP
+     
+     Permet de modifier les valeurs :
+     
+     - Addition
+     - Multiplication
+     - Conversion d'échelle
+     - Normalisation
+     
+     Exemple :
+     
+     ```text
+     0 → 1
+     ```
+     
+     vers
+     
+     ```text
+     0 → 360
+     ```
+     
+     pour contrôler un angle de rotation.
+     
+     <br>
+     # 7. Contrôle entre opérateurs
+     
+     Il n'est généralement pas possible de connecter directement certains types d'opérateurs.
+     
+     Cependant, les données d'un CHOP peuvent contrôler les paramètres d'autres opérateurs.
+     
+     Exemple :
+     
+     ```text
+     Mouse In CHOP
+           ↓
+     Transform TOP
+     ```
+     
+     La position de la souris déplace l'image.
 
 <br>
 # 8. Les SOP (Surface Operators)
