@@ -705,40 +705,8 @@ Lorsque le calcul prend trop de temps :
 Le « cooking » représente le calcul effectué par les opérateurs.
 
 Plus un réseau est complexe, plus le temps de cuisson augmente.
+
 <br>
-
-## 7. Exemple de projet complet
-
-Créer une vidéo déformée par un bruit procédural.
-
-```text
-Movie File In TOP
-        │
-        ▼
-Displace TOP
-        │
-        ▼
-Out TOP
-```
-
-Le déplacement est généré par :
-
-```text
-Noise CHOP
-       │
-       ▼
-CHOP To TOP
-       │
-       ▼
-Displace TOP
-```
-
-Résultat :
-
-- La vidéo se déforme continuellement.
-- Le mouvement est fluide et organique.
-- Aucun calcul manuel n'est nécessaire.
-
 
 
 
