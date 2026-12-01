@@ -131,439 +131,439 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 | COMP | Organisation des réseaux |
 
 
-!!! Tip
 
-	=== "TOP"
-	
-	    <br>
-	    
-	    # Les TOP (Texture Operators)
-	
-	    ## Définition
-	
-	    Les TOP servent à manipuler des images.
-	
-	    Ils fonctionnent principalement avec le GPU, ce qui permet un traitement rapide des images.
-	
-	
-	
-	    ## Principales utilisations
-	
-	    ### Importer des médias
-	
-	    - Images JPG
-	    - Images PNG
-	    - Vidéos MP4
-	    - Vidéos MOV
-	
-	    ### Générer du contenu
-	
-	    - Texte
-	    - Formes
-	    - Motifs procéduraux
-	
-	    ### Transformer une image
-	
-	    - Rotation
-	    - Déplacement
-	    - Zoom
-	    - Distorsion
-	
-	    ### Combiner plusieurs images
-	
-	    - Fusion
-	    - Addition
-	    - Multiplication
-	    - Superposition
-	
-	
-	    ## TOP courants
-	
-	    ### Movie File In TOP
-	
-	    - Importe un fichier vidéo.
-	
-	    ### Text TOP
-	
-	    - Génère du texte comme image.
-	
-	    ### Transform TOP
-	
-	    Permet :
-	
-	    - rotation
-	    - translation
-	    - mise à l'échelle
-	
-	    ### Composite TOP
-	
-	    Combine plusieurs images.
-	
-	=== "CHOP"
 
-		<br>
+=== "TOP"
+
+	<br>
 	
-		# Les CHOP (Channel Operators)
-		 
-		## Définition
-		 
-		Les CHOP manipulent des données numériques organisées en canaux.
-		 
-		Un canal est une série de valeurs.
-		 
-		Exemple :
-		 
-		| Canal | Valeur |
-		|---------|---------|
-		| tx | 0.5 |
-		| ty | 0.2 |
-		| scale | 1.2 |
-		 
+	# Les TOP (Texture Operators)
+
+	## Définition
+
+	Les TOP servent à manipuler des images.
+
+	Ils fonctionnent principalement avec le GPU, ce qui permet un traitement rapide des images.
+
+
+
+	## Principales utilisations
+
+	### Importer des médias
+
+	- Images JPG
+	- Images PNG
+	- Vidéos MP4
+	- Vidéos MOV
+
+	### Générer du contenu
+
+	- Texte
+	- Formes
+	- Motifs procéduraux
+
+	### Transformer une image
+
+	- Rotation
+	- Déplacement
+	- Zoom
+	- Distorsion
+
+	### Combiner plusieurs images
+
+	- Fusion
+	- Addition
+	- Multiplication
+	- Superposition
+
+
+	## TOP courants
+
+	### Movie File In TOP
+
+	- Importe un fichier vidéo.
+
+	### Text TOP
+
+	- Génère du texte comme image.
+
+	### Transform TOP
+
+	Permet :
+
+	- rotation
+	- translation
+	- mise à l'échelle
+
+	### Composite TOP
+
+	Combine plusieurs images.
+
+=== "CHOP"
+
+	<br>
+
+	# Les CHOP (Channel Operators)
+	 
+	## Définition
+	 
+	Les CHOP manipulent des données numériques organisées en canaux.
+	 
+	Un canal est une série de valeurs.
+	 
+	Exemple :
+	 
+	| Canal | Valeur |
+	|---------|---------|
+	| tx | 0.5 |
+	| ty | 0.2 |
+	| scale | 1.2 |
+	 
+
+	 
+	## Utilisations fréquentes
+	 
+	- Animation
+	- Contrôle de paramètres
+	- Audio
+	- Capteurs
+	- MIDI
+	- Interaction utilisateur
+	 
+
+	 
+	## Mouse In CHOP
+	 
+	Capture :
+	 
+	- Position X
+	- Position Y
+	- Clics souris
+	 
+	Exemple :
+	 
+	```text
+	Mouse In CHOP
+	   ↓
+	Position d'un objet
+	 ```
+	 
 	
-		 
-		## Utilisations fréquentes
-		 
-		- Animation
-		- Contrôle de paramètres
-		- Audio
-		- Capteurs
-		- MIDI
-		- Interaction utilisateur
-		 
+	 
+	## LFO CHOP
+	 
+	Produit une oscillation périodique.
+	 
+	Applications :
+	 
+	- Mouvement répétitif
+	- Pulsation
+	- Clignotement
+	 
+	```text
+	LFO
+	 ↓
+	Rotation
+	```
+	 
 	
-		 
-		## Mouse In CHOP
-		 
-		Capture :
-		 
-		- Position X
-		- Position Y
-		- Clics souris
-		 
-		Exemple :
-		 
-		```text
-		Mouse In CHOP
+	 
+	## Noise CHOP
+	 
+	Produit un signal aléatoire fluide.
+	 
+	Applications :
+	 
+	- Mouvement organique
+	- Tremblement
+	- Effets naturels
+	 
+
+	 
+	## Math CHOP
+	 
+	Permet de modifier les valeurs :
+	 
+	- Addition
+	- Multiplication
+	- Conversion d'échelle
+	- Normalisation
+	 
+	Exemple :
+	 
+	```text
+	0 → 1
+	```
+	 
+	vers
+	 
+	```text
+	0 → 360
+	```
+	 
+	pour contrôler un angle de rotation.
+	 
+	<br>
+	 
+	# Contrôle entre opérateurs
+	 
+	Il n'est généralement pas possible de connecter directement certains types d'opérateurs.
+	Cependant, les données d'un CHOP peuvent contrôler les paramètres d'autres opérateurs.
+	 
+	Exemple :
+	 
+	```text
+	Mouse In CHOP
 		   ↓
-		Position d'un objet
-		 ```
+	Transform TOP
+	 ```
 		 
-		
-		 
-		## LFO CHOP
-		 
-		Produit une oscillation périodique.
-		 
-		Applications :
-		 
-		- Mouvement répétitif
-		- Pulsation
-		- Clignotement
-		 
-		```text
-		LFO
-		 ↓
-		Rotation
-		```
-		 
-		
-		 
-		## Noise CHOP
-		 
-		Produit un signal aléatoire fluide.
-		 
-		Applications :
-		 
-		- Mouvement organique
-		- Tremblement
-		- Effets naturels
-		 
+	La position de la souris déplace l'image.
+
+=== "SOP"
+
+	<br>
 	
-		 
-		## Math CHOP
-		 
-		Permet de modifier les valeurs :
-		 
-		- Addition
-		- Multiplication
-		- Conversion d'échelle
-		- Normalisation
-		 
-		Exemple :
-		 
-		```text
-		0 → 1
-		```
-		 
-		vers
-		 
-		```text
-		0 → 360
-		```
-		 
-		pour contrôler un angle de rotation.
-		 
-		<br>
-		 
-		# Contrôle entre opérateurs
-		 
-		Il n'est généralement pas possible de connecter directement certains types d'opérateurs.
-		Cependant, les données d'un CHOP peuvent contrôler les paramètres d'autres opérateurs.
-		 
-		Exemple :
-		 
-		```text
-		Mouse In CHOP
-			   ↓
-		Transform TOP
-		 ```
-		     
-		La position de la souris déplace l'image.
+	# Les SOP (Surface Operators)
 	
-	=== "SOP"
+	## Définition
 	
-		<br>
-		
-		# Les SOP (Surface Operators)
-		
-		## Définition
-		
-		Les SOP servent à créer et modifier la géométrie 3D.
-		
-		Ils manipulent :
-		
-		- Points
-		- Sommets
-		- Arêtes
-		- Polygones
-		
-		
-		
-		## Géométries courantes
-		
-		### Box SOP
-		
-		Crée un cube.
-		
-		### Sphere SOP
-		
-		Crée une sphère.
-		
-		### Grid SOP
-		
-		Crée une grille.
-		
-		### Line SOP
-		
-		Crée une ligne.
-		
+	Les SOP servent à créer et modifier la géométrie 3D.
 	
-		
-		## Applications
-		
-		- Modélisation
-		- Animation 3D
-		- Particules
-		- Visualisation de données
+	Ils manipulent :
 	
-	=== "MAT"
+	- Points
+	- Sommets
+	- Arêtes
+	- Polygones
 	
-		<br>
-		
-		# Les MAT (Material Operators)
-		
-		## Définition
-		
-		Les MAT déterminent l'apparence visuelle d'un objet 3D.
-		
-		Ils contrôlent :
-		
-		- Couleur
-		- Réflexion
-		- Brillance
-		- Transparence
-		- Textures
-		
-		
-		
-		## Constant MAT
-		
-		Matériau simple.
-		
-		Caractéristiques :
-		
-		- Couleur uniforme
-		- Aucun éclairage complexe
-		
-		
-		
-		## Phong MAT
-		
-		Matériau plus réaliste.
-		
-		Fonctions :
-		
-		- Éclairage
-		- Reflets
-		- Textures
-		- Effets spéculaires
-		
-		
-		
-		## Normal Map
-		
-		Permet de simuler du relief sans ajouter de géométrie.
-		
-		Avantages :
-		
-		- Plus réaliste
-		- Très performant
-		
-		
-		
-		## Height Map
-		
-		Utilise une image pour déformer une surface.
-		
-		Applications :
-		
-		- Terrains
-		- Eau
-		- Reliefs
 	
-	=== "DAT"
 	
-		<br>
-		
-		# Les DAT (Data Operators)
-		
-		## Définition
-		
-		Les DAT servent à travailler avec du texte et des données structurées.
-		
-		
-		
-		## Types de DAT
-		
-		### Text DAT
-		
-		Contient du texte.
-		
-		Exemple :
-		
-		```text
-		Bonjour TouchDesigner
-		```
-		
-		### Table DAT
-		
-		Contient des tableaux.
-		
-		| Nom | Valeur |
-		|------|----------|
-		| Température | 21 |
-		| Humidité | 55 |
-		
-		
-		
-		## Utilisations
-		
-		- Scripts Python
-		- Communications réseau
-		- Fichiers XML
-		- Fichiers CSV
-		- APIs Web
-		- Arduino
-		<br>
-		
-		# Python dans TouchDesigner
-		
-		TouchDesigner intègre Python pour automatiser le comportement des projets.
-		
-		Exemple :
-		
-		```python
-		op('constant1').par.value0 = 10
-		```
-		
-		Cette ligne modifie la valeur d'un opérateur.
-		
-		
-		
-		## Applications
-		
-		- Contrôle des paramètres
-		- Automatisation
-		- Création dynamique de contenu
-		- Traitement de données externes
-		
-		<br>
-		
-		# Utiliser des données provenant d'Internet
-		
-		TouchDesigner peut récupérer des données à partir d'APIs Web.
-		
-		Exemple :
-		
-		```text
-		API météo
-		    ↓
-		Web DAT
-		    ↓
-		XML DAT
-		    ↓
-		Table DAT
-		    ↓
-		Visualisation graphique
-		```
-		
-		Applications :
-		
-		- Données météorologiques
-		- Données financières
-		- Réseaux sociaux
-		- Objets connectés
+	## Géométries courantes
 	
-	=== "COMP"
+	### Box SOP
 	
-		<br>
-		
-		# Les COMP (Components)
-		
-		## Définition
-		
-		Les COMP servent à organiser les projets.
-		
-		Ils regroupent plusieurs opérateurs dans un seul composant.
-		
-		
-		
-		## Pourquoi utiliser les COMP ?
-		
-		### Organisation
-		
-		Un grand projet devient plus facile à gérer.
-		
-		### Réutilisation
-		
-		Un composant peut être réutilisé dans plusieurs projets.
-		
-		### Encapsulation
-		
-		On peut cacher la complexité interne.
-		
-		
-		
-		## Exemple
-		
-		```text
-		Projet
-		│
-		├── Interface COMP
-		├── Audio COMP
-		├── Vidéo COMP
-		└── Contrôle COMP
-		```
+	Crée un cube.
+	
+	### Sphere SOP
+	
+	Crée une sphère.
+	
+	### Grid SOP
+	
+	Crée une grille.
+	
+	### Line SOP
+	
+	Crée une ligne.
+	
+
+	
+	## Applications
+	
+	- Modélisation
+	- Animation 3D
+	- Particules
+	- Visualisation de données
+
+=== "MAT"
+
+	<br>
+	
+	# Les MAT (Material Operators)
+	
+	## Définition
+	
+	Les MAT déterminent l'apparence visuelle d'un objet 3D.
+	
+	Ils contrôlent :
+	
+	- Couleur
+	- Réflexion
+	- Brillance
+	- Transparence
+	- Textures
+	
+	
+	
+	## Constant MAT
+	
+	Matériau simple.
+	
+	Caractéristiques :
+	
+	- Couleur uniforme
+	- Aucun éclairage complexe
+	
+	
+	
+	## Phong MAT
+	
+	Matériau plus réaliste.
+	
+	Fonctions :
+	
+	- Éclairage
+	- Reflets
+	- Textures
+	- Effets spéculaires
+	
+	
+	
+	## Normal Map
+	
+	Permet de simuler du relief sans ajouter de géométrie.
+	
+	Avantages :
+	
+	- Plus réaliste
+	- Très performant
+	
+	
+	
+	## Height Map
+	
+	Utilise une image pour déformer une surface.
+	
+	Applications :
+	
+	- Terrains
+	- Eau
+	- Reliefs
+
+=== "DAT"
+
+	<br>
+	
+	# Les DAT (Data Operators)
+	
+	## Définition
+	
+	Les DAT servent à travailler avec du texte et des données structurées.
+	
+	
+	
+	## Types de DAT
+	
+	### Text DAT
+	
+	Contient du texte.
+	
+	Exemple :
+	
+	```text
+	Bonjour TouchDesigner
+	```
+	
+	### Table DAT
+	
+	Contient des tableaux.
+	
+	| Nom | Valeur |
+	|------|----------|
+	| Température | 21 |
+	| Humidité | 55 |
+	
+	
+	
+	## Utilisations
+	
+	- Scripts Python
+	- Communications réseau
+	- Fichiers XML
+	- Fichiers CSV
+	- APIs Web
+	- Arduino
+	<br>
+	
+	# Python dans TouchDesigner
+	
+	TouchDesigner intègre Python pour automatiser le comportement des projets.
+	
+	Exemple :
+	
+	```python
+	op('constant1').par.value0 = 10
+	```
+	
+	Cette ligne modifie la valeur d'un opérateur.
+	
+	
+	
+	## Applications
+	
+	- Contrôle des paramètres
+	- Automatisation
+	- Création dynamique de contenu
+	- Traitement de données externes
+	
+	<br>
+	
+	# Utiliser des données provenant d'Internet
+	
+	TouchDesigner peut récupérer des données à partir d'APIs Web.
+	
+	Exemple :
+	
+	```text
+	API météo
+		↓
+	Web DAT
+		↓
+	XML DAT
+		↓
+	Table DAT
+		↓
+	Visualisation graphique
+	```
+	
+	Applications :
+	
+	- Données météorologiques
+	- Données financières
+	- Réseaux sociaux
+	- Objets connectés
+
+=== "COMP"
+
+	<br>
+	
+	# Les COMP (Components)
+	
+	## Définition
+	
+	Les COMP servent à organiser les projets.
+	
+	Ils regroupent plusieurs opérateurs dans un seul composant.
+	
+	
+	
+	## Pourquoi utiliser les COMP ?
+	
+	### Organisation
+	
+	Un grand projet devient plus facile à gérer.
+	
+	### Réutilisation
+	
+	Un composant peut être réutilisé dans plusieurs projets.
+	
+	### Encapsulation
+	
+	On peut cacher la complexité interne.
+	
+	
+	
+	## Exemple
+	
+	```text
+	Projet
+	│
+	├── Interface COMP
+	├── Audio COMP
+	├── Vidéo COMP
+	└── Contrôle COMP
+	```
 <br>
 
 ## 5. Générateurs et filtres
