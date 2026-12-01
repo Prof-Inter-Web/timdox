@@ -7,7 +7,7 @@
 ```text
 📁 nomdefamille-prenom-tp2
 │
-├─ 📁 site
+├─ 📁 nom du projet
 │  │
 │  ├─ 📁 assets
 │  │  ├─ 📁 img
@@ -46,6 +46,8 @@ Au cours de cette étape, vous devrez développer les styles CSS en même temps 
 
 - [ ] Indenter correctement tous les fichiers HTML et CSS avec l'extension Prettier
 - [ ] Tester toutes les énigmes pour s'assurer que les liens fonctionnent
+
+## Github
 
 ### 1. Envoyer le projet sur GitHub depuis VS Code
 
