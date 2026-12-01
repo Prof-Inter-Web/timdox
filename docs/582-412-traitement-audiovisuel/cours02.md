@@ -44,7 +44,7 @@ Chaque pixel contient généralement quatre canaux :
 
 L'ensemble de ces valeurs constitue les informations visuelles d'une image.
 
----
+
 
 ## Flux de données
 
@@ -95,7 +95,7 @@ Exemple :
 Vidéo → Transformation → Affichage
 ```
 
----
+
 
 ## Les connexions
 
@@ -112,6 +112,7 @@ Operator C
 ```
 
 Chaque opérateur reçoit des données, les transforme puis transmet le résultat.
+
 <br>
 
 # 4. Les familles d'opérateurs
@@ -138,7 +139,7 @@ Les TOP servent à manipuler des images.
 
 Ils fonctionnent principalement avec le GPU, ce qui permet un traitement rapide des images.
 
----
+
 
 ## Principales utilisations
 
