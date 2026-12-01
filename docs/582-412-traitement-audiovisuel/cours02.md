@@ -130,71 +130,71 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 | DAT | Texte et données |
 | COMP | Organisation des réseaux |
 
-<br>
+
 
 === "TOP"
 
-# Les TOP (Texture Operators)
-     
-## Définition
-     
-     Les TOP servent à manipuler des images.
-     
-     Ils fonctionnent principalement avec le GPU, ce qui permet un traitement rapide des images.
-     
-     
-     
-## Principales utilisations
-     
-### Importer des médias
-     
-     - Images JPG
-     - Images PNG
-     - Vidéos MP4
-     - Vidéos MOV
-     
-### Générer du contenu
-     
-     - Texte
-     - Formes
-     - Motifs procéduraux
-     
-### Transformer une image
-     
-     - Rotation
-     - Déplacement
-     - Zoom
-     - Distorsion
-     
-### Combiner plusieurs images
-     
-     - Fusion
-     - Addition
-     - Multiplication
-     - Superposition
-     
-     
-## TOP courants
-     
-### Movie File In TOP
-     
-       - Importe un fichier vidéo.
-     
-### Text TOP
-     
-      - Génère du texte comme image.
-     
-### Transform TOP
-     
-     Permet :
-     
-     - rotation
-     - translation
-     - mise à l'échelle
-     
-### Composite TOP
-     
-     Combine plusieurs images.
+    # Les TOP (Texture Operators)
+
+    ## Définition
+
+    Les TOP servent à manipuler des images.
+
+    Ils fonctionnent principalement avec le GPU, ce qui permet un traitement rapide des images.
+
+
+
+    ## Principales utilisations
+
+    ### Importer des médias
+
+    - Images JPG
+    - Images PNG
+    - Vidéos MP4
+    - Vidéos MOV
+
+    ### Générer du contenu
+
+    - Texte
+    - Formes
+    - Motifs procéduraux
+
+    ### Transformer une image
+
+    - Rotation
+    - Déplacement
+    - Zoom
+    - Distorsion
+
+    ### Combiner plusieurs images
+
+    - Fusion
+    - Addition
+    - Multiplication
+    - Superposition
+
+
+    ## TOP courants
+
+    ### Movie File In TOP
+
+    - Importe un fichier vidéo.
+
+    ### Text TOP
+
+    - Génère du texte comme image.
+
+    ### Transform TOP
+
+    Permet :
+
+    - rotation
+    - translation
+    - mise à l'échelle
+
+    ### Composite TOP
+
+    Combine plusieurs images.
 
 === "CHOP"
 
