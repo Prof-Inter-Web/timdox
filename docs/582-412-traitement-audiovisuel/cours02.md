@@ -134,9 +134,9 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 
 === "TOP"
 
-     # Les TOP (Texture Operators)
+# Les TOP (Texture Operators)
      
-     ## Définition
+## Définition
      
      Les TOP servent à manipuler des images.
      
@@ -144,29 +144,29 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
      
      
      
-     ## Principales utilisations
+## Principales utilisations
      
-     ### Importer des médias
+### Importer des médias
      
      - Images JPG
      - Images PNG
      - Vidéos MP4
      - Vidéos MOV
      
-     ### Générer du contenu
+### Générer du contenu
      
      - Texte
      - Formes
      - Motifs procéduraux
      
-     ### Transformer une image
+### Transformer une image
      
      - Rotation
      - Déplacement
      - Zoom
      - Distorsion
      
-     ### Combiner plusieurs images
+### Combiner plusieurs images
      
      - Fusion
      - Addition
@@ -174,17 +174,17 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
      - Superposition
      
      
-     ## TOP courants
+## TOP courants
      
-     ### Movie File In TOP
+### Movie File In TOP
      
        - Importe un fichier vidéo.
      
-     ### Text TOP
+### Text TOP
      
       - Génère du texte comme image.
      
-     ### Transform TOP
+### Transform TOP
      
      Permet :
      
@@ -192,7 +192,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
      - translation
      - mise à l'échelle
      
-     ### Composite TOP
+### Composite TOP
      
      Combine plusieurs images.
 
