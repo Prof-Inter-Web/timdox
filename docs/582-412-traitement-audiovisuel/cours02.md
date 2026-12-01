@@ -1,7 +1,7 @@
 # Cours 2
 
 # 1. Qu'est-ce que TouchDesigner ?
-![](https://tse4.mm.bing.net/th/id/OIP.G1x-YqS14CLQjgKzWlAOcQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3){.w-100 data-zoom-image}
+![](https://i.ytimg.com/vi/8QmV_NNwZxs/maxresdefault.jpg){.w-100 data-zoom-image}
 
 **TouchDesigner** est un logiciel de programmation visuelle permettant de créer des projets multimédias interactifs en temps réel.
 
