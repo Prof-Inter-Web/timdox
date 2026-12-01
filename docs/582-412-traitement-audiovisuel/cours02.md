@@ -1,6 +1,6 @@
 # Cours 2
 
-# 1. Qu'est-ce que TouchDesigner ?
+## 1. Qu'est-ce que TouchDesigner ?
 ![](https://i.ytimg.com/vi/8QmV_NNwZxs/maxresdefault.jpg){.w-100 data-zoom-image}
 
 **TouchDesigner** est un logiciel de programmation visuelle permettant de créer des projets multimédias interactifs en temps réel.
@@ -18,9 +18,9 @@ Contrairement à la programmation traditionnelle basée sur l'écriture de code,
 
 <br>
 
-# 2. Les deux types de flux
+## 2. Les deux types de flux
 
-## Flux visuel
+### Flux visuel
 
 Le flux visuel représente les informations graphiques :
 
@@ -29,7 +29,7 @@ Le flux visuel représente les informations graphiques :
 - Textures
 - Rendus 3D
 
-### Le pixel
+#### Le pixel
 
 Une image numérique est composée de pixels.
 
@@ -46,7 +46,7 @@ L'ensemble de ces valeurs constitue les informations visuelles d'une image.
 
 
 
-## Flux de données
+### Flux de données
 
 Le flux de données représente des valeurs numériques.
 
@@ -69,11 +69,11 @@ Volume audio → Taille d'un cercle
 ```
 <br>
 
-# 3. La programmation nodale
+## 3. La programmation nodale
 
 ![](https://forum.derivative.ca/uploads/default/original/2X/4/4a77776b71f75ae74ae7b476393d5739a9bbc2a3.jpeg){.w-100 data-zoom-image}
 
-## Le principe
+### Le principe
 
 Dans TouchDesigner, un programme est construit sous forme de réseau.
 
@@ -97,7 +97,7 @@ Vidéo → Transformation → Affichage
 
 
 
-## Les connexions
+### Les connexions
 
 Les connexions permettent de faire circuler l'information entre les opérateurs.
 
@@ -115,7 +115,7 @@ Chaque opérateur reçoit des données, les transforme puis transmet le résulta
 
 <br>
 
-# 4. Les familles d'opérateurs
+## 4. Les familles d'opérateurs
 
 ![](https://blog-imgs-166.fc2.com/k/a/z/kazufumi1984engineer/20231117TD_Fig02.png){.w-100 data-zoom-image}
 
@@ -200,6 +200,8 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	    Combine plusieurs images.
 	
 	=== "CHOP"
+
+		<br>
 	
 		# Les CHOP (Channel Operators)
 		 
@@ -303,7 +305,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 		 
 		<br>
 		 
-		# 7. Contrôle entre opérateurs
+		# Contrôle entre opérateurs
 		 
 		Il n'est généralement pas possible de connecter directement certains types d'opérateurs.
 		Cependant, les données d'un CHOP peuvent contrôler les paramètres d'autres opérateurs.
@@ -322,7 +324,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	
 		<br>
 		
-		# 8. Les SOP (Surface Operators)
+		# Les SOP (Surface Operators)
 		
 		## Définition
 		
@@ -368,7 +370,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	
 		<br>
 		
-		# 9. Les MAT (Material Operators)
+		# Les MAT (Material Operators)
 		
 		## Définition
 		
@@ -433,7 +435,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	
 		<br>
 		
-		# 10. Les DAT (Data Operators)
+		# Les DAT (Data Operators)
 		
 		## Définition
 		
@@ -474,7 +476,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 		- Arduino
 		<br>
 		
-		# 11. Python dans TouchDesigner
+		# Python dans TouchDesigner
 		
 		TouchDesigner intègre Python pour automatiser le comportement des projets.
 		
@@ -496,7 +498,8 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 		- Traitement de données externes
 		
 		<br>
-		# 12. Utiliser des données provenant d'Internet
+		
+		# Utiliser des données provenant d'Internet
 		
 		TouchDesigner peut récupérer des données à partir d'APIs Web.
 		
@@ -525,7 +528,7 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 	
 		<br>
 		
-		# 13. Les COMP (Components)
+		# Les COMP (Components)
 		
 		## Définition
 		
@@ -561,48 +564,49 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 		├── Vidéo COMP
 		└── Contrôle COMP
 		```
-		<br>
-		# 14. Générateurs et filtres
-		
-		## Générateurs
-		
-		Créent des données ou des images.
-		
-		Exemples :
-		
-		- Noise CHOP
-		- LFO CHOP
-		- Constant CHOP
-		- Text TOP
-		
-		Ils produisent de l'information sans nécessairement recevoir d'entrée.
-		
-		
-		
-		## Filtres
-		
-		Modifient une entrée existante.
-		
-		Exemples :
-		
-		- Transform TOP
-		- Blur TOP
-		- Composite TOP
-		- Math CHOP
-		
-		```text
-		Entrée
-		  ↓
-		Filtre
-		  ↓
-		Résultat
-		```
+<br>
+
+## 5. Générateurs et filtres
+
+### Générateurs
+
+Créent des données ou des images.
+
+Exemples :
+
+- Noise CHOP
+- LFO CHOP
+- Constant CHOP
+- Text TOP
+
+Ils produisent de l'information sans nécessairement recevoir d'entrée.
+
+
+
+### Filtres
+
+Modifient une entrée existante.
+
+Exemples :
+
+- Transform TOP
+- Blur TOP
+- Composite TOP
+- Math CHOP
+
+```text
+Entrée
+  ↓
+Filtre
+  ↓
+Résultat
+```
 	
 <br>
 
-# 15. Interface de TouchDesigner
+## 6. Interface de TouchDesigner
 
-## Éditeur de réseaux
+### Éditeur de réseaux
 
 Zone principale de travail.
 
@@ -614,7 +618,7 @@ Permet :
 
 ---
 
-## Fenêtre des paramètres
+### Fenêtre des paramètres
 
 Affiche les propriétés de l'opérateur sélectionné.
 
@@ -627,7 +631,7 @@ Exemples :
 
 ---
 
-## Timeline
+### Timeline
 
 Permet :
 
@@ -638,7 +642,7 @@ Permet :
 
 ---
 
-## Palette
+### Palette
 
 Bibliothèque d'opérateurs et de composants.
 <br>
@@ -661,7 +665,7 @@ Objectif habituel :
 
 ---
 
-## Temps disponible par image
+### Temps disponible par image
 
 À 60 FPS :
 
@@ -675,7 +679,7 @@ Chaque image doit être calculée en moins de 16,6 ms.
 
 ---
 
-## Frame Drop
+### Frame Drop
 
 Lorsque le calcul prend trop de temps :
 
@@ -684,14 +688,14 @@ Lorsque le calcul prend trop de temps :
 
 ---
 
-## Cooking
+### Cooking
 
 Le « cooking » représente le calcul effectué par les opérateurs.
 
 Plus un réseau est complexe, plus le temps de cuisson augmente.
 <br>
 
-# 17. Exemple de projet complet
+## 7. Exemple de projet complet
 
 Créer une vidéo déformée par un bruit procédural.
 
