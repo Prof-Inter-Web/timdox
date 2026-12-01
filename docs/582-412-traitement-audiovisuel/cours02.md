@@ -657,7 +657,7 @@ Bibliothèque d'opérateurs et de composants.
 
 <br>
 
-# 16. Temps réel et performance
+# 7. Temps réel et performance
 
 ## FPS
 
