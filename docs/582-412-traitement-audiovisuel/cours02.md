@@ -71,6 +71,8 @@ Volume audio → Taille d'un cercle
 
 # 3. La programmation nodale
 
+![](https://forum.derivative.ca/uploads/default/original/2X/4/4a77776b71f75ae74ae7b476393d5739a9bbc2a3.jpeg){.w-100 data-zoom-image}
+
 ## Le principe
 
 Dans TouchDesigner, un programme est construit sous forme de réseau.
@@ -113,6 +115,8 @@ Chaque opérateur reçoit des données, les transforme puis transmet le résulta
 <br>
 
 # 4. Les familles d'opérateurs
+
+![](https://blog-imgs-166.fc2.com/k/a/z/kazufumi1984engineer/20231117TD_Fig02.png){.w-100 data-zoom-image}
 
 TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 
