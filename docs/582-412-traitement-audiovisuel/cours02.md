@@ -622,7 +622,7 @@ Permet :
 
 ### Fenêtre des paramètres
 
-![](https://interactiveimmersive.io/wp-content/uploads/2023/05/CleanShot-2023-05-18-at-13.08.18.gif){.w-100 data-zoom-image}
+![](https://derivative.ca/sites/default/files/field/image/td_modoparametros_1.gif){.w-100 data-zoom-image}
 
 Affiche les propriétés de l'opérateur sélectionné.
 
@@ -637,6 +637,9 @@ Exemples :
 
 ### Timeline
 
+
+![](https://forum.derivative.ca/uploads/default/original/4X/9/b/c/9bcdd995ff24572a3fc878d37e1c4d2fc00916e1.png){.w-100 data-zoom-image}
+
 Permet :
 
 - Lecture
@@ -648,12 +651,17 @@ Permet :
 
 ### Palette
 
+![](https://docs.derivative.ca/images/2/2b/Palette.2.jpg){.w-100 data-zoom-image}
+
 Bibliothèque d'opérateurs et de composants.
+
 <br>
 
 # 16. Temps réel et performance
 
 ## FPS
+
+![](https://interactiveimmersive.io/wp-content/uploads/2022/01/02-Changing-Project-FPS.gif){.w-100 data-zoom-image}
 
 FPS signifie :
 
@@ -667,7 +675,7 @@ Objectif habituel :
 60 FPS
 ```
 
----
+
 
 ### Temps disponible par image
 
@@ -681,7 +689,7 @@ Objectif habituel :
 
 Chaque image doit être calculée en moins de 16,6 ms.
 
----
+
 
 ### Frame Drop
 
@@ -690,7 +698,7 @@ Lorsque le calcul prend trop de temps :
 - certaines images sont perdues ;
 - l'animation devient moins fluide.
 
----
+
 
 ### Cooking
 
@@ -731,7 +739,7 @@ Résultat :
 - Le mouvement est fluide et organique.
 - Aucun calcul manuel n'est nécessaire.
 
----
+
 
 
 
