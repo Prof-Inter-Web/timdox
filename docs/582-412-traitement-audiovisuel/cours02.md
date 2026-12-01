@@ -606,6 +606,8 @@ Résultat
 
 ## 6. Interface de TouchDesigner
 
+![](https://forum.derivative.ca/uploads/default/original/3X/4/7/47533ac27293a43c3770522b4e6ba25e054d94bb.jpeg){.w-100 data-zoom-image}
+
 ### Éditeur de réseaux
 
 Zone principale de travail.
@@ -619,6 +621,8 @@ Permet :
 ---
 
 ### Fenêtre des paramètres
+
+![](https://interactiveimmersive.io/wp-content/uploads/2023/05/CleanShot-2023-05-18-at-13.08.18.gif){.w-100 data-zoom-image}
 
 Affiche les propriétés de l'opérateur sélectionné.
 
