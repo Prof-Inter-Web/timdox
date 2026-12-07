@@ -132,11 +132,14 @@ TouchDesigner organise les opérateurs en plusieurs familles spécialisées.
 
 <button onclick="document.getElementById('mon-popup').showModal()">Ouvrir le popup</button>
 
+<button onclick="document.getElementById('mon-popup').showModal()">Ouvrir le popup</button>
+
 <dialog id="mon-popup" style="border-radius: 8px; border: 1px solid #ccc; padding: 20px;">
-  <h3>Titre du popup</h3>
-  <p>Votre contenu ou vos instructions ici.</p>
-  <button onclick="this.closest('dialog').close()">Fermer</button>
+<h3>Titre du popup</h3>
+<p>Votre contenu ou vos instructions ici.</p>
+<button onclick="this.closest('dialog').close()">Fermer</button>
 </dialog>
+
 
 
 
