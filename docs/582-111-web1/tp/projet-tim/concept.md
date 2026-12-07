@@ -19,7 +19,6 @@ Exemples en ligne :
 
 !!! tip "Fichiers du site"
    
-    [Projet T.I.M](./Escape-Game.zip)
     [Télécharger les fichiers :fontawesome-solid-download:](./Escape-Game.zip){ .md-button download}
 
 
