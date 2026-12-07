@@ -17,16 +17,11 @@ Exemples en ligne :
 
 * <https://prof-inter-web.github.io/Escape-Game/index.html> (par votre humble enseignant)
 
-!!! tip "Fichiers du site"
+!!! warning "Fichiers du site"
    
     [Télécharger les fichiers :fontawesome-solid-download:](./Escape-Game.zip){ .md-button download}
 
 
-
-
-!!! warning "Pas de choix de réponse"
-
-    Dans ce type de jeu, il est important de ne pas laisser à l'utilisateur un choix de réponse. Celui-ci ne doit pas résoudre une énigme par élimination. Il doit l'avoir résolue.
 
 ## Types d’énigmes
 
