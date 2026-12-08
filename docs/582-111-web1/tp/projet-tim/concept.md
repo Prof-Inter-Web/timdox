@@ -23,12 +23,12 @@ Exemples en ligne :
 
 !!! note "Checkbox Hack"
 
-      On place l’<input> tout en haut pour utiliser le Checkbox Hack, une astuce CSS qui permet de créer des interactions sans JavaScript.
+      On place l’`<input>` tout en haut pour utiliser le **Checkbox Hack**, une astuce CSS qui permet de créer des interactions sans JavaScript.
 
-      1. Pourquoi tout en haut ?
+      ### 1. Pourquoi tout en haut ?
+      En CSS, le sélecteur `~` ne peut cibler que les éléments **qui suivent** au même niveau dans le code. En mettant `#interrupteur` au début du `<body>`, il peut contrôler à la fois `.arriere-plan` et `.terminal` qui viennent après lui :
       
-      En CSS, le sélecteur ~ ne peut cibler que les éléments qui suivent au même niveau dans le code. En mettant #interrupteur au début du <body>, il peut contrôler à la fois .arriere-plan et .terminal qui viennent après lui :
-      css
+      ```css
       /* Éclaire l'arrière-plan quand la case est cochée */
       #interrupteur:checked ~ .arriere-plan {
           filter: brightness(1.5);
@@ -38,13 +38,12 @@ Exemples en ligne :
       #interrupteur:checked ~ .terminal .indice-cache {
           opacity: 1;
       }
-      Utilisez le code avec précaution.
-      (S'il était dans .terminal, il ne pourrait pas modifier .arriere-plan).
+      ```
+      *(S'il était dans `.terminal`, il ne pourrait pas modifier `.arriere-plan`).*
       
-      2. Pourquoi le <label> est ailleurs ?
+      ### 2. Pourquoi le `<label>` est ailleurs ?
+      Comme l’`<input>` est caché tout en haut, le `<label for="interrupteur">` sert de **télécommande**. Il permet de placer le bouton cliquable n'importe où dans la page (ici, dans le terminal) tout en activant la case à cocher à distance.
       
-      Comme l’<input> est caché tout en haut, le <label for="interrupteur"> sert de télécommande. Il permet de placer le bouton cliquable n'importe où dans la page (ici, dans le terminal) tout en activant la case à cocher à distance.
-
 
 
 ## Types d’énigmes
