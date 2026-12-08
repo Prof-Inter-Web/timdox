@@ -52,7 +52,7 @@ Les images peuvent être :
 
 - [ ] Inscrire les choix dans le document de conception
 
-##Arborescence du site
+## Arborescence du site
 
 La phase d'arborescence sert à structurer la navigation et l'organisation des pages du projet afin d'avoir une vue d'ensemble claire des liens et du parcours de l'utilisateur avant de commencer le développement.
 
