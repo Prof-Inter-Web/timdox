@@ -49,14 +49,25 @@ Au cours de cette étape, vous devrez développer les styles CSS en même temps 
 
 ## Github
 
-### 1. Envoyer le projet sur GitHub depuis VS Code
+![Github](./github.png)
 
-Vous pouvez publier vos fichiers directement via l'interface graphique intégrée à VS Code.
+### 1. Préparer l'envoi dans VS Code
 
-* **Ouvrir le panneau Git.** Cliquez sur l'icône de contrôle de code source dans la barre latérale gauche (raccourci `Ctrl + Shift + G`).
-* **Initialiser le dépôt.** Cliquez sur le bouton bleu **Initialiser le dépôt** (*Initialize Repository*).
-* **Préparer et valider les fichiers.** Saisissez un message dans la zone de texte en haut (par exemple `Version initiale`), puis cliquez sur **Valider** (*Commit*) et acceptez de tout indexer (*Stage All Changes*).
-* **Publier sur GitHub.** Cliquez sur **Publier la branche** (*Publish Branch*). Autorisez la connexion à votre compte GitHub si demandé, choisissez un nom de dépôt et sélectionnez **Publish to GitHub public repository** (un dépôt public est requis pour l'offre gratuite de GitHub Pages).
+* **Ouvrir le panneau Git.** Cliquez sur l'icône de branche (Contrôle de code source) dans la barre latérale gauche, ou utilisez le raccourci `Ctrl + Shift + G` (Windows/Linux) ou `Cmd + Shift + G` (Mac).
+* **Lancer la publication.** Cliquez sur le bouton bleu **Publish to GitHub**.
+* **Autoriser l'accès.** Si c'est votre première fois, une fenêtre contextuelle vous demandera l'autorisation de vous connecter à GitHub via votre navigateur. Cliquez sur **Allow** et validez la connexion sur la page web qui s'ouvre.
+
+### 2. Configurer le dépôt en ligne
+
+Une fois connecté, une liste déroulante apparaît tout en haut de la fenêtre VS Code :
+
+* **Nommer le dépôt.** Par défaut, VS Code reprend le nom de votre dossier local. Vous pouvez le modifier à cette étape si nécessaire.
+* **Choisir la visibilité.** Sélectionnez **Publish to GitHub private repository** (recommandé pour vos projets personnels ou en cours) ou **Publish to GitHub public repository** (visible par tous).
+
+### 3. Sélectionner les fichiers à envoyer
+
+* **Cocher les fichiers.** VS Code affiche la liste des fichiers présents dans votre dossier. Par défaut, ils sont tous cochés. Décochez ceux que vous ne voulez pas envoyer (comme des fichiers temporaires ou des mots de passe).
+* **Valider.** Cliquez sur **OK** (ou appuyez sur `Entrée`).
 
 ### 2. Activer GitHub Pages
 
