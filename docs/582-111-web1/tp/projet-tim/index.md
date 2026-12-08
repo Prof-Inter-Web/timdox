@@ -25,7 +25,7 @@ Le TP2 consiste à créer un petit jeu d'évasion comprenant une page d'accueil,
 </div>
 
 <div class="grid grid-1-2" markdown>
-  ![](https://giphy.com/embed/Cc2lafq8xjgu4" width="480" height="269" style="" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="https://giphy.com/gifs/text-github-nodegit-Cc2lafq8xjgu4)
+  ![](https://giphy.com/embed/Cc2lafq8xjgu4)
 
   **[Déposer sur Github](./github.md){.stretched-link .back}**
 </div>
