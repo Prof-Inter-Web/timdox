@@ -69,7 +69,9 @@ Une fois connecté, une liste déroulante apparaît tout en haut de la fenêtre 
 * **Cocher les fichiers.** VS Code affiche la liste des fichiers présents dans votre dossier. Par défaut, ils sont tous cochés. Décochez ceux que vous ne voulez pas envoyer (comme des fichiers temporaires ou des mots de passe).
 * **Valider.** Cliquez sur **OK** (ou appuyez sur `Entrée`).
 
-### 2. Activer GitHub Pages
+---
+
+### 4. Activer GitHub Pages
 
 Une fois vos fichiers envoyés en ligne, il reste à activer la mise en ligne du site.
 
@@ -78,7 +80,9 @@ Une fois vos fichiers envoyés en ligne, il reste à activer la mise en ligne du
 * **Choisir la branche source.** Sous la section *Build and deployment* > *Source*, laissez **Deploy from a branch**. Sous *Branch*, sélectionnez **main** (et le dossier `/ (root)`), puis cliquez sur **Save**.
 * **Récupérer le lien du site.** Patientez une à deux minutes puis actualisez la page. L'adresse publique de votre site (au format `https://github.io`) apparaîtra en haut de cette section.
 
-### 3. Mettre à jour le site par la suite
+---
+
+### 5. Mettre à jour le site par la suite
 
 Chaque modification future suivra ce cycle rapide directement dans VS Code :
 
