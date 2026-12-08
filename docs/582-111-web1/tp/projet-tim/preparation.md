@@ -20,7 +20,7 @@ Exemples :
 
 ## Concevoir une scène
 
-![](./exemple.png){data-zoom-image}
+![](./exemple2.png){data-zoom-image}
 
 - [ ] Dans le document de conception, pour chacune des **6 énigmes**, remplir les informations suivantes :
 
