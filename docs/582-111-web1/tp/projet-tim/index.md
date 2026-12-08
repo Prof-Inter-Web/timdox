@@ -25,9 +25,9 @@ Le TP2 consiste à créer un petit jeu d'évasion comprenant une page d'accueil,
 </div>
 
 <div class="grid grid-1-2" markdown>
-  ![](https://giphy.com/embed/Cc2lafq8xjgu4)
+  ![](https://1000logos.net/wp-content/uploads/2018/11/GitHub-logo.jpg)
 
-  **[Déposer sur Github](./github.md){.stretched-link .back}**
+  **[Déposer sur GitHub + Concour](./github.md){.stretched-link .back}**
 </div>
 
 ## Remise
