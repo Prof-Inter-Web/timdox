@@ -52,6 +52,12 @@ Les images peuvent être :
 
 - [ ] Inscrire les choix dans le document de conception
 
+##Arborescence du site
+
+La phase d'arborescence sert à structurer la navigation et l'organisation des pages du projet afin d'avoir une vue d'ensemble claire des liens et du parcours de l'utilisateur avant de commencer le développement.
+
+- [ ] Avec draw.io, réaliser l'arborescence du site et l'insérer dans le document de conception.
+
 ## Wireframe
 
 La phase de Wireframe sert à mettre en place les éléments dans une page afin de faciliter la programmation en évitant le plus possible l'improvisation quant au positionnement des éléments.
