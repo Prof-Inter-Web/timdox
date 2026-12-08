@@ -1,0 +1,4179 @@
+
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://prof-inter-web.github.io/timdox/582-412-traitement-audiovisuel/cours02.html">
+      
+      
+        <link rel="prev" href="cours01.html">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Cours 2 - TIMDoX</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+        <script src="https://unpkg.com/iframe-worker/shim"></script>
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="https://unpkg.com/tippy.js@6/animations/shift-away.css">
+    
+      <link rel="stylesheet" href="https://unpkg.com/lightgallery@2.8.2/css/lightgallery.css">
+    
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/tokyo-night-dark.min.css">
+    
+      <link rel="stylesheet" href="../_/extra.css">
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+      <link rel="stylesheet" href="../assets/slides/css/slides.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-BFKT7FS4P2"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-BFKT7FS4P2",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-BFKT7FS4P2",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#cours-2" class="md-skip">
+          Aller au contenu
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="En-tête">
+    <a href=".." title="TIMDoX" class="md-header__button md-logo" aria-label="TIMDoX" data-md-component="logo">
+      
+  <img src="../_/logo-tim2.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            TIMDoX
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Cours 2
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Rechercher" placeholder="Rechercher" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Recherche">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Effacer" aria-label="Effacer" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initialisation de la recherche
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="TIMDoX" class="md-nav__button md-logo" aria-label="TIMDoX" data-md-component="logo">
+      
+  <img src="../_/logo-tim2.svg" alt="logo">
+
+    </a>
+    TIMDoX
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../582-111-web1/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Web 1
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_1" id="__nav_1_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Web 1
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-111-web1/cours01.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-111-web1/cours02.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-111-web1/cours03.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-111-web1/cours04.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-111-web1/cours05.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-111-web1/cours06.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-111-web1/cours07.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-111-web1/cours08.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 8
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-111-web1/cours09.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 9
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-111-web1/cours10.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 10
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-111-web1/cours11.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 11
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-111-web1/cours12.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 12
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-111-web1/cours13.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 13
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-111-web1/cours14.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 14
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-111-web1/cours15.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 15
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Web 2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Web 2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-211-web2/index.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Web 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-211-web2/cours01.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-211-web2/cours02.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-211-web2/cours03.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-211-web2/cours04.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-211-web2/cours05.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-211-web2/cours06.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-211-web2/cours07.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-211-web2/cours08.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 8
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-211-web2/cours09.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 9
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-211-web2/cours10.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 10
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-211-web2/cours11.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 11
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-211-web2/cours12.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 12
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-211-web2/cours13.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 13
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-211-web2/cours14.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 14
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-211-web2/cours15.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 15
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../582-411-web4/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Web 4
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Web 4
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-411-web4/cours01.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-411-web4/cours02.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-411-web4/cours03.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-411-web4/cours04.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-411-web4/cours05.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-411-web4/cours06.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-411-web4/cours07.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-411-web4/cours08.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 8
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-411-web4/cours09.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 9
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-411-web4/cours10.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 10
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-411-web4/cours11.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 11
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-411-web4/cours12.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 12
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-411-web4/cours13/index.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 13
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-411-web4/cours14/index.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 14
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-411-web4/cours15/index.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 15
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../582-131-audio1/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Audio 1
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Audio 1
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-131-audio1/cours01.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-131-audio1/cours02.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-131-audio1/cours03.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-131-audio1/cours04.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-131-audio1/cours05.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-131-audio1/cours06.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-131-audio1/cours07.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-131-audio1/cours08.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 8
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-131-audio1/cours09.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 9
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-131-audio1/cours10.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 10
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-131-audio1/cours11.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 11
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-131-audio1/cours12.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 12
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-131-audio1/cours13.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 13
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-131-audio1/cours14.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 14
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../582-131-audio1/cours15.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 15
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Traitement Audiovisuel
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Traitement Audiovisuel
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cours01.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 2
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="cours02.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-quest-ce-que-touchdesigner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          1. Qu'est-ce que TouchDesigner ?
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-les-deux-types-de-flux" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          2. Les deux types de flux
+        </span>
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Les deux types de flux">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#flux-visuel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Flux visuel
+        </span>
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Flux visuel">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#le-pixel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Le pixel
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#flux-de-donnees" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Flux de données
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-la-programmation-nodale" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          3. La programmation nodale
+        </span>
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. La programmation nodale">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#le-principe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Le principe
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#les-connexions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Les connexions
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-les-familles-doperateurs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          4. Les familles d'opérateurs
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-generateurs-et-filtres" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          5. Générateurs et filtres
+        </span>
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Générateurs et filtres">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#generateurs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Générateurs
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#filtres" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Filtres
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-interface-de-touchdesigner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          6. Interface de TouchDesigner
+        </span>
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Interface de TouchDesigner">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#editeur-de-reseaux" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Éditeur de réseaux
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fenetre-des-parametres" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Fenêtre des paramètres
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#timeline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Timeline
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#palette" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Palette
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cours03.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cours04.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cours05.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cours06.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cours07.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cours08.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 8
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cours09.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 9
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cours10.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 10
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cours11.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 11
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cours12.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 12
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cours13/index.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 13
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cours14/index.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 14
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cours15/index.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cours 15
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-quest-ce-que-touchdesigner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          1. Qu'est-ce que TouchDesigner ?
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-les-deux-types-de-flux" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          2. Les deux types de flux
+        </span>
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Les deux types de flux">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#flux-visuel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Flux visuel
+        </span>
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Flux visuel">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#le-pixel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Le pixel
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#flux-de-donnees" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Flux de données
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-la-programmation-nodale" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          3. La programmation nodale
+        </span>
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. La programmation nodale">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#le-principe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Le principe
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#les-connexions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Les connexions
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-les-familles-doperateurs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          4. Les familles d'opérateurs
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-generateurs-et-filtres" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          5. Générateurs et filtres
+        </span>
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Générateurs et filtres">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#generateurs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Générateurs
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#filtres" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Filtres
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-interface-de-touchdesigner" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          6. Interface de TouchDesigner
+        </span>
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Interface de TouchDesigner">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#editeur-de-reseaux" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Éditeur de réseaux
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fenetre-des-parametres" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Fenêtre des paramètres
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#timeline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Timeline
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#palette" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        <span class="md-typeset">
+          Palette
+        </span>
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<div><h1 id="cours-2">Cours 2<a class="headerlink" href="#cours-2" title="Permanent link">¶</a></h1>
+<h2 id="1-quest-ce-que-touchdesigner">1. Qu'est-ce que TouchDesigner ?<a class="headerlink" href="#1-quest-ce-que-touchdesigner" title="Permanent link">¶</a></h2>
+<p><img alt="" class="w-100" data-zoom-image="data-zoom-image" src="https://i.ytimg.com/vi/8QmV_NNwZxs/maxresdefault.jpg"></p>
+<p><strong>TouchDesigner</strong> est un logiciel de programmation visuelle permettant de créer des projets multimédias interactifs en temps réel.</p>
+<p>Applications courantes :</p>
+<ul>
+<li>Installations interactives</li>
+<li>Art numérique</li>
+<li>Mapping vidéo</li>
+<li>Interfaces interactives</li>
+<li>Performances audiovisuelles</li>
+<li>Réalité virtuelle et immersive</li>
+</ul>
+<p>Contrairement à la programmation traditionnelle basée sur l'écriture de code, TouchDesigner repose principalement sur une approche appelée <strong>programmation nodale</strong>.</p>
+<p><br></p>
+<h2 id="2-les-deux-types-de-flux">2. Les deux types de flux<a class="headerlink" href="#2-les-deux-types-de-flux" title="Permanent link">¶</a></h2>
+<h3 id="flux-visuel">Flux visuel<a class="headerlink" href="#flux-visuel" title="Permanent link">¶</a></h3>
+<p>Le flux visuel représente les informations graphiques :</p>
+<ul>
+<li>Images</li>
+<li>Vidéos</li>
+<li>Textures</li>
+<li>Rendus 3D</li>
+</ul>
+<h4 id="le-pixel">Le pixel<a class="headerlink" href="#le-pixel" title="Permanent link">¶</a></h4>
+<p>Une image numérique est composée de pixels.</p>
+<p>Chaque pixel contient généralement quatre canaux :</p>
+<table>
+<thead>
+<tr>
+<th>Canal</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R</td>
+<td>Rouge</td>
+</tr>
+<tr>
+<td>G</td>
+<td>Vert</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Bleu</td>
+</tr>
+<tr>
+<td>A</td>
+<td>Alpha (transparence)</td>
+</tr>
+</tbody>
+</table>
+<p>L'ensemble de ces valeurs constitue les informations visuelles d'une image.</p>
+<h3 id="flux-de-donnees">Flux de données<a class="headerlink" href="#flux-de-donnees" title="Permanent link">¶</a></h3>
+<p>Le flux de données représente des valeurs numériques.</p>
+<p>Exemples :</p>
+<ul>
+<li>Position de la souris</li>
+<li>Données audio</li>
+<li>Contrôleurs MIDI</li>
+<li>Capteurs</li>
+<li>Horloge système</li>
+<li>Données provenant d'Internet</li>
+</ul>
+<p>Ces données peuvent ensuite être utilisées pour contrôler des éléments visuels.</p>
+<p>Exemple :</p>
+<p></p><div class="highlight"><pre><span></span><code>Position souris → Déplacement d'une image
+Volume audio → Taille d'un cercle
+</code></pre></div>
+<br>
+<h2 id="3-la-programmation-nodale">3. La programmation nodale<a class="headerlink" href="#3-la-programmation-nodale" title="Permanent link">¶</a></h2>
+<p><img alt="" class="w-100" data-zoom-image="data-zoom-image" src="https://forum.derivative.ca/uploads/default/original/2X/4/4a77776b71f75ae74ae7b476393d5739a9bbc2a3.jpeg"></p>
+<h3 id="le-principe">Le principe<a class="headerlink" href="#le-principe" title="Permanent link">¶</a></h3>
+<p>Dans TouchDesigner, un programme est construit sous forme de réseau.</p>
+<p>Un réseau est composé de :</p>
+<ul>
+<li>Nœuds</li>
+<li>Connexions</li>
+<li>Flux d'information</li>
+</ul>
+<p>Chaque nœud effectue une opération précise.</p>
+<div class="highlight"><pre><span></span><code>Source → Traitement → Résultat
+</code></pre></div>
+<p>Exemple :</p>
+<div class="highlight"><pre><span></span><code>Vidéo → Transformation → Affichage
+</code></pre></div>
+<h3 id="les-connexions">Les connexions<a class="headerlink" href="#les-connexions" title="Permanent link">¶</a></h3>
+<p>Les connexions permettent de faire circuler l'information entre les opérateurs.</p>
+<div class="highlight"><pre><span></span><code>Operator A
+     │
+     ▼
+Operator B
+     │
+     ▼
+Operator C
+</code></pre></div>
+<p>Chaque opérateur reçoit des données, les transforme puis transmet le résultat.</p>
+<p><br></p>
+<h2 id="4-les-familles-doperateurs">4. Les familles d'opérateurs<a class="headerlink" href="#4-les-familles-doperateurs" title="Permanent link">¶</a></h2>
+<p><img alt="" class="w-100" data-zoom-image="data-zoom-image" src="https://blog-imgs-166.fc2.com/k/a/z/kazufumi1984engineer/20231117TD_Fig02.png"></p>
+<p>TouchDesigner organise les opérateurs en plusieurs familles spécialisées.</p>
+<table>
+<thead>
+<tr>
+<th>Famille</th>
+<th>Utilisation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TOP</td>
+<td>Images et vidéos</td>
+</tr>
+<tr>
+<td>CHOP</td>
+<td>Données et signaux</td>
+</tr>
+<tr>
+<td>SOP</td>
+<td>Géométrie 3D</td>
+</tr>
+<tr>
+<td>MAT</td>
+<td>Matériaux</td>
+</tr>
+<tr>
+<td>DAT</td>
+<td>Texte et données</td>
+</tr>
+<tr>
+<td>COMP</td>
+<td>Organisation des réseaux</td>
+</tr>
+</tbody>
+</table>
+<p><dialog id="mon-popup" style="border-radius: 8px; border: 1px solid #ccc; padding: 20px;"></dialog></p>
+<h3>Titre du popup</h3>
+<p>Votre contenu ou vos instructions ici.</p>
+<p><button onclick="this.closest('dialog').close()">Fermer</button>
+</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:6"><input checked id="top" name="__tabbed_1" type="radio"><input id="chop" name="__tabbed_1" type="radio"><input id="sop" name="__tabbed_1" type="radio"><input id="mat" name="__tabbed_1" type="radio"><input id="dat" name="__tabbed_1" type="radio"><input id="comp" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="top">TOP</label><label for="chop">CHOP</label><label for="sop">SOP</label><label for="mat">MAT</label><label for="dat">DAT</label><label for="comp">COMP</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p><br></p>
+<p><strong>Les TOP (Texture Operators)</strong></p>
+<p>Définition :</p>
+<ul>
+<li>Les TOP servent à manipuler des images.</li>
+</ul>
+<p>Ils fonctionnent principalement avec le GPU, ce qui permet un traitement rapide des images.</p>
+<p><strong>Principales utilisations</strong></p>
+<p>Importer des médias :</p>
+<ul>
+<li>Images JPG</li>
+<li>Images PNG</li>
+<li>Vidéos MP4</li>
+<li>Vidéos MOV</li>
+</ul>
+<p>Générer du contenu :</p>
+<ul>
+<li>Texte</li>
+<li>Formes</li>
+<li>Motifs procéduraux</li>
+</ul>
+<p>Transformer une image :</p>
+<ul>
+<li>Rotation</li>
+<li>Déplacement</li>
+<li>Zoom</li>
+<li>Distorsion</li>
+</ul>
+<p>Combiner plusieurs images :</p>
+<ul>
+<li>Fusion</li>
+<li>Addition</li>
+<li>Multiplication</li>
+<li>Superposition</li>
+</ul>
+<p><strong>TOP courants</strong></p>
+<p>Movie File In TOP :</p>
+<ul>
+<li>Importe un fichier vidéo.</li>
+</ul>
+<p>Text TOP :</p>
+<ul>
+<li>Génère du texte comme image.</li>
+</ul>
+<p>Transform TOP :</p>
+<p>Permet :</p>
+<ul>
+<li>rotation</li>
+<li>translation</li>
+<li>mise à l'échelle</li>
+</ul>
+<p><strong>Composite TOP</strong></p>
+<ul>
+<li>Combine plusieurs images.</li>
+</ul>
+</div>
+<div class="tabbed-block">
+<p><br></p>
+<p><strong>Les CHOP (Channel Operators)</strong></p>
+<p>Définition :</p>
+<ul>
+<li>Les CHOP manipulent des données numériques organisées en canaux.</li>
+</ul>
+<p>Un canal est une série de valeurs.</p>
+<p>Exemple :</p>
+<table>
+<thead>
+<tr>
+<th>Canal</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>tx</td>
+<td>0.5</td>
+</tr>
+<tr>
+<td>ty</td>
+<td>0.2</td>
+</tr>
+<tr>
+<td>scale</td>
+<td>1.2</td>
+</tr>
+</tbody>
+</table>
+<p>Utilisations fréquentes :</p>
+<ul>
+<li>Animation</li>
+<li>Contrôle de paramètres</li>
+<li>Audio</li>
+<li>Capteurs</li>
+<li>MIDI</li>
+<li>Interaction utilisateur</li>
+</ul>
+<p>Mouse In CHOP :</p>
+<p>Capture :</p>
+<ul>
+<li>Position X</li>
+<li>Position Y</li>
+<li>Clics souris</li>
+</ul>
+<p>Exemple :</p>
+<div class="highlight"><pre><span></span><code>Mouse In CHOP
+   ↓
+Position d'un objet
+ ```
+
+
+
+**LFO CHOP**
+
+- Produit une oscillation périodique.
+
+Applications :
+
+- Mouvement répétitif
+- Pulsation
+- Clignotement
+
+```text
+LFO
+ ↓
+Rotation
+</code></pre></div>
+<p><strong>Noise CHOP</strong></p>
+<p>Produit un signal aléatoire fluide.</p>
+<p>Applications :</p>
+<ul>
+<li>Mouvement organique</li>
+<li>Tremblement</li>
+<li>Effets naturels</li>
+</ul>
+<p><strong>Math CHOP</strong></p>
+<p>Permet de modifier les valeurs :</p>
+<ul>
+<li>Addition</li>
+<li>Multiplication</li>
+<li>Conversion d'échelle</li>
+<li>Normalisation</li>
+</ul>
+<p>Exemple :</p>
+<div class="highlight"><pre><span></span><code>0 → 1
+</code></pre></div>
+<p>vers</p>
+<div class="highlight"><pre><span></span><code>0 → 360
+</code></pre></div>
+<p>pour contrôler un angle de rotation.</p>
+<p><br></p>
+<p><strong>Contrôle entre opérateurs</strong></p>
+<p>Il n'est généralement pas possible de connecter directement certains types d'opérateurs.
+Cependant, les données d'un CHOP peuvent contrôler les paramètres d'autres opérateurs.</p>
+<p>Exemple :</p>
+<p><code>text
+Mouse In CHOP
+       ↓
+Transform TOP</code></p>
+<p>La position de la souris déplace l'image.</p>
+</div>
+<div class="tabbed-block">
+<p><br></p>
+<p><strong>Les SOP (Surface Operators)</strong></p>
+<p>Définition :</p>
+<ul>
+<li>Les SOP servent à créer et modifier la géométrie 3D.</li>
+</ul>
+<p>Ils manipulent :</p>
+<ul>
+<li>Points</li>
+<li>Sommets</li>
+<li>Arêtes</li>
+<li>Polygones</li>
+</ul>
+<p>**Géométries courantes:</p>
+<p>Box SOP :</p>
+<ul>
+<li>Crée un cube.</li>
+</ul>
+<p>Sphere SOP :</p>
+<ul>
+<li>Crée une sphère.</li>
+</ul>
+<p>Grid SOP :</p>
+<ul>
+<li>Crée une grille.</li>
+</ul>
+<p>Line SOP :</p>
+<ul>
+<li>Crée une ligne.</li>
+</ul>
+<p><strong>Applications</strong></p>
+<ul>
+<li>Modélisation</li>
+<li>Animation 3D</li>
+<li>Particules</li>
+<li>Visualisation de données</li>
+</ul>
+</div>
+<div class="tabbed-block">
+<p><br></p>
+<p><strong>Les MAT (Material Operators)</strong></p>
+<p>Définition :</p>
+<ul>
+<li>Les MAT déterminent l'apparence visuelle d'un objet 3D.</li>
+</ul>
+<p>Ils contrôlent :</p>
+<ul>
+<li>Couleur</li>
+<li>Réflexion</li>
+<li>Brillance</li>
+<li>Transparence</li>
+<li>Textures</li>
+</ul>
+<p><strong>Constant MAT</strong></p>
+<ul>
+<li>Matériau simple.</li>
+</ul>
+<p>Caractéristiques :</p>
+<ul>
+<li>Couleur uniforme</li>
+<li>Aucun éclairage complexe</li>
+</ul>
+<p><strong>Phong MAT</strong></p>
+<ul>
+<li>Matériau plus réaliste.</li>
+</ul>
+<p>Fonctions :</p>
+<ul>
+<li>Éclairage</li>
+<li>Reflets</li>
+<li>Textures</li>
+<li>Effets spéculaires</li>
+</ul>
+<p><strong>Normal Map</strong></p>
+<ul>
+<li>Permet de simuler du relief sans ajouter de géométrie.</li>
+</ul>
+<p>Avantages :</p>
+<ul>
+<li>Plus réaliste</li>
+<li>Très performant</li>
+</ul>
+<p><strong>Height Map</strong></p>
+<ul>
+<li>Utilise une image pour déformer une surface.</li>
+</ul>
+<p>Applications :</p>
+<ul>
+<li>Terrains</li>
+<li>Eau</li>
+<li>Reliefs</li>
+</ul>
+</div>
+<div class="tabbed-block">
+<p><br></p>
+<p><strong>Les DAT (Data Operators)</strong></p>
+<p>Définition :</p>
+<ul>
+<li>Les DAT servent à travailler avec du texte et des données structurées.</li>
+</ul>
+<p><strong>Types de DAT</strong></p>
+<p>Text DAT :</p>
+<ul>
+<li>Contient du texte.</li>
+</ul>
+<p>Exemple :</p>
+<div class="highlight"><pre><span></span><code>Bonjour TouchDesigner
+</code></pre></div>
+<p>Table DAT :</p>
+<ul>
+<li>Contient des tableaux.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Nom</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Température</td>
+<td>21</td>
+</tr>
+<tr>
+<td>Humidité</td>
+<td>55</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Utilisations</strong></p>
+<ul>
+<li>Scripts Python</li>
+<li>Communications réseau</li>
+<li>Fichiers XML</li>
+<li>Fichiers CSV</li>
+<li>APIs Web</li>
+<li>Arduino
+<br></li>
+</ul>
+<p><strong>Python dans TouchDesigner</strong></p>
+<p>TouchDesigner intègre Python pour automatiser le comportement des projets.</p>
+<p>Exemple :</p>
+<div class="highlight"><pre><span></span><code><span class="n">op</span><span class="p">(</span><span class="s1">'constant1'</span><span class="p">)</span><span class="o">.</span><span class="n">par</span><span class="o">.</span><span class="n">value0</span> <span class="o">=</span> <span class="mi">10</span>
+</code></pre></div>
+<p>Cette ligne modifie la valeur d'un opérateur.</p>
+<p><strong>Applications</strong></p>
+<ul>
+<li>Contrôle des paramètres</li>
+<li>Automatisation</li>
+<li>Création dynamique de contenu</li>
+<li>Traitement de données externes</li>
+</ul>
+<p><br></p>
+<p><strong>Utiliser des données provenant d'Internet</strong></p>
+<p>TouchDesigner peut récupérer des données à partir d'APIs Web.</p>
+<p>Exemple :</p>
+<div class="highlight"><pre><span></span><code>API météo
+    ↓
+Web DAT
+    ↓
+XML DAT
+    ↓
+Table DAT
+    ↓
+Visualisation graphique
+</code></pre></div>
+<p>Applications :</p>
+<ul>
+<li>Données météorologiques</li>
+<li>Données financières</li>
+<li>Réseaux sociaux</li>
+<li>Objets connectés</li>
+</ul>
+</div>
+<div class="tabbed-block">
+<p><br></p>
+<p><strong>Les COMP (Components)</strong></p>
+<p>Définition :</p>
+<ul>
+<li>Les COMP servent à organiser les projets.</li>
+</ul>
+<p>Ils regroupent plusieurs opérateurs dans un seul composant.</p>
+<p><strong>Pourquoi utiliser les COMP ?</strong></p>
+<p>Organisation :</p>
+<ul>
+<li>Un grand projet devient plus facile à gérer.</li>
+</ul>
+<p>Réutilisation :</p>
+<ul>
+<li>Un composant peut être réutilisé dans plusieurs projets.</li>
+</ul>
+<p>Encapsulation :</p>
+<ul>
+<li>On peut cacher la complexité interne.</li>
+</ul>
+<p><strong>Exemple</strong></p>
+<div class="highlight"><pre><span></span><code>Projet
+│
+├── Interface COMP
+├── Audio COMP
+├── Vidéo COMP
+└── Contrôle COMP
+</code></pre></div>
+</div>
+</div>
+</div>
+<p><br>
+<br>
+<br></p>
+<hr>
+<h2 id="5-generateurs-et-filtres">5. Générateurs et filtres<a class="headerlink" href="#5-generateurs-et-filtres" title="Permanent link">¶</a></h2>
+<h3 id="generateurs">Générateurs<a class="headerlink" href="#generateurs" title="Permanent link">¶</a></h3>
+<p>Créent des données ou des images.</p>
+<p>Exemples :</p>
+<ul>
+<li>Noise CHOP</li>
+<li>LFO CHOP</li>
+<li>Constant CHOP</li>
+<li>Text TOP</li>
+</ul>
+<p>Ils produisent de l'information sans nécessairement recevoir d'entrée.</p>
+<h3 id="filtres">Filtres<a class="headerlink" href="#filtres" title="Permanent link">¶</a></h3>
+<p>Modifient une entrée existante.</p>
+<p>Exemples :</p>
+<ul>
+<li>Transform TOP</li>
+<li>Blur TOP</li>
+<li>Composite TOP</li>
+<li>Math CHOP</li>
+</ul>
+<div class="highlight"><pre><span></span><code>Entrée
+  ↓
+Filtre
+  ↓
+Résultat
+</code></pre></div>
+<p><br></p>
+<h2 id="6-interface-de-touchdesigner">6. Interface de TouchDesigner<a class="headerlink" href="#6-interface-de-touchdesigner" title="Permanent link">¶</a></h2>
+<p><img alt="" class="w-100" data-zoom-image="data-zoom-image" src="https://forum.derivative.ca/uploads/default/original/3X/4/7/47533ac27293a43c3770522b4e6ba25e054d94bb.jpeg"></p>
+<h3 id="editeur-de-reseaux">Éditeur de réseaux<a class="headerlink" href="#editeur-de-reseaux" title="Permanent link">¶</a></h3>
+<p>Zone principale de travail.</p>
+<p>Permet :</p>
+<ul>
+<li>Créer des opérateurs</li>
+<li>Connecter les opérateurs</li>
+<li>Organiser les réseaux</li>
+</ul>
+<hr>
+<h3 id="fenetre-des-parametres">Fenêtre des paramètres<a class="headerlink" href="#fenetre-des-parametres" title="Permanent link">¶</a></h3>
+<p><img alt="" class="w-100" data-zoom-image="data-zoom-image" src="https://derivative.ca/sites/default/files/field/image/td_modoparametros_1.gif"></p>
+<p>Affiche les propriétés de l'opérateur sélectionné.</p>
+<p>Exemples :</p>
+<ul>
+<li>Taille</li>
+<li>Position</li>
+<li>Couleur</li>
+<li>Rotation</li>
+</ul>
+<hr>
+<h3 id="timeline">Timeline<a class="headerlink" href="#timeline" title="Permanent link">¶</a></h3>
+<p><img alt="" class="w-100" data-zoom-image="data-zoom-image" src="https://forum.derivative.ca/uploads/default/original/4X/9/b/c/9bcdd995ff24572a3fc878d37e1c4d2fc00916e1.png"></p>
+<p>Permet :</p>
+<ul>
+<li>Lecture</li>
+<li>Arrêt</li>
+<li>Contrôle du temps</li>
+<li>Animation</li>
+</ul>
+<hr>
+<h3 id="palette">Palette<a class="headerlink" href="#palette" title="Permanent link">¶</a></h3>
+<p><img alt="" class="w-50" data-zoom-image="data-zoom-image" src="https://docs.derivative.ca/images/2/2b/Palette.2.jpg"></p>
+<p>Bibliothèque d'opérateurs et de composants.</p>
+<p><br></p>
+<h1 id="7-temps-reel-et-performance">7. Temps réel et performance<a class="headerlink" href="#7-temps-reel-et-performance" title="Permanent link">¶</a></h1>
+<h2 id="fps">FPS<a class="headerlink" href="#fps" title="Permanent link">¶</a></h2>
+<p><img alt="" class="w-100" data-zoom-image="data-zoom-image" src="https://interactiveimmersive.io/wp-content/uploads/2022/01/02-Changing-Project-FPS.gif"></p>
+<p>FPS signifie :</p>
+<p><strong>Frames Per Second</strong></p>
+<p>Nombre d'images affichées chaque seconde.</p>
+<p>Objectif habituel :</p>
+<div class="highlight"><pre><span></span><code>60 FPS
+</code></pre></div>
+<h3 id="temps-disponible-par-image">Temps disponible par image<a class="headerlink" href="#temps-disponible-par-image" title="Permanent link">¶</a></h3>
+<p>À 60 FPS :</p>
+<div class="highlight"><pre><span></span><code>1000 ms ÷ 60
+=
+16,6 ms
+</code></pre></div>
+<p>Chaque image doit être calculée en moins de 16,6 ms.</p>
+<h3 id="frame-drop">Frame Drop<a class="headerlink" href="#frame-drop" title="Permanent link">¶</a></h3>
+<p>Lorsque le calcul prend trop de temps :</p>
+<ul>
+<li>certaines images sont perdues ;</li>
+<li>l'animation devient moins fluide.</li>
+</ul>
+<h3 id="cooking">Cooking<a class="headerlink" href="#cooking" title="Permanent link">¶</a></h3>
+<p>Le « cooking » représente le calcul effectué par les opérateurs.</p>
+<p>Plus un réseau est complexe, plus le temps de cuisson augmente.</p>
+<p><br></p>
+<div class="slides-deck" style="
+            --slide-padding: 64px;
+            --slide-max-width: 1200px;
+            --slide-aspect-ratio: 16/9;
+            --slide-font-size: 24px;
+        "><div class="slides-viewport"><iframe class="slide" src="../slides/slides/pptx-cours02/slide1.html" style="display: block"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide2.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide3.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide4.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide5.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide6.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide7.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide8.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide9.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide10.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide11.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide12.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide13.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide14.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide15.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide16.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide17.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide18.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide19.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide20.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide21.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide22.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide23.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide24.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide25.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide26.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide27.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide28.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide29.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide30.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide31.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide32.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide33.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide34.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide35.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide36.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide37.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide38.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide39.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide40.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide41.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide42.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide43.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide44.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide45.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide46.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide47.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide48.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide49.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide50.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide51.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide52.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide53.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide54.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide55.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide56.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide57.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide58.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide59.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide60.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide61.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide62.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide63.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide64.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide65.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide66.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide67.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide68.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide69.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide70.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide71.html" style="display: none"></iframe><iframe class="slide" src="../slides/slides/pptx-cours02/slide72.html" style="display: none"></iframe></div><div class="slides-controls"><div class="nav-controls"><button class="prev-slide" title="Previous (← Left arrow)">←</button><span class="slide-progress">1 / 72</span><button class="next-slide" title="Next (→ Right arrow)">→</button></div><button class="fullscreen-toggle" title="Toggle fullscreen (F)">⛶</button></div></div></div>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Techniques d’intégration multimédia | Collège Montmorency
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.indexes", "navigation.sections", "content.code.copy", "content.tabs.link"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copi\u00e9 dans le presse-papier", "clipboard.copy": "Copier dans le presse-papier", "search.result.more.one": "1 de plus sur cette page", "search.result.more.other": "# de plus sur cette page", "search.result.none": "Aucun document trouv\u00e9", "search.result.one": "1 document trouv\u00e9", "search.result.other": "# documents trouv\u00e9s", "search.result.placeholder": "Taper pour d\u00e9marrer la recherche", "search.result.term.missing": "Non trouv\u00e9", "select.version": "S\u00e9lectionner la version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../_/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+        <script src="https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js"></script>
+      
+        <script src="https://unpkg.com/fireworks-js@2.x/dist/index.umd.js"></script>
+      
+        <script src="https://unpkg.com/lightgallery@2.8.2/lightgallery.min.js"></script>
+      
+        <script src="https://unpkg.com/@popperjs/core@2/dist/umd/popper.min.js"></script>
+      
+        <script src="https://unpkg.com/tippy.js@6/dist/tippy-bundle.umd.min.js"></script>
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.2.0/highlight.min.js"></script>
+      
+        <script src="../_/extra.js"></script>
+      
+        <script src="../_/image-zoom.js"></script>
+      
+        <script src="../_/gallery.js"></script>
+      
+        <script src="../_/tooltip.js"></script>
+      
+        <script src="../_/color-preview.js"></script>
+      
+        <script src="../assets/slides/js/slides.js"></script>
+      
+    
+  </body>
+</html>
